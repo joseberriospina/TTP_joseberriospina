@@ -1,0 +1,1396 @@
+{
+  "corridas": 270,
+  "corridas_con_reproduccion_de_politica": 270,
+  "reevaluaciones": 1716,
+  "comprobaciones_basicas": 1080,
+  "comprobaciones_adicionales": 636,
+  "reevaluaciones_por_modelo": {
+    "b8": 360,
+    "residual": 720,
+    "inversion": 636
+  },
+  "ejemplos_inversion": [
+    {
+      "instancia": "fnl4461-U01",
+      "semilla": 50000001,
+      "decision_s": 8.943811318,
+      "iteracion_decision": 572,
+      "accion_tabla_inicial": 1,
+      "accion_agente": 1,
+      "ciudades_invertidas": 866,
+      "iteracion_intercambio": 573,
+      "iteracion_record": 609,
+      "record_s": 9.516268799,
+      "Z_record": 2320364.074237381,
+      "movimiento_record": "intercambio",
+      "Z_final_D20_B8": 2319358.116402354
+    },
+    {
+      "instancia": "fnl4461-U01",
+      "semilla": 50000003,
+      "decision_s": 7.459678639,
+      "iteracion_decision": 451,
+      "accion_tabla_inicial": 0,
+      "accion_agente": 1,
+      "ciudades_invertidas": 739,
+      "iteracion_intercambio": 452,
+      "iteracion_record": 480,
+      "record_s": 7.931909626,
+      "Z_record": 2320373.7215084145,
+      "movimiento_record": "intercambio",
+      "Z_final_D20_B8": 2319358.116402354
+    }
+  ],
+  "huellas_por_corrida": [
+    {
+      "id": "a280-BSC01__50000001__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "43d1edb96e333642754d86f70e154014584467755e5008c97595c4a301faac7d"
+    },
+    {
+      "id": "a280-BSC01__50000001__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "647e005d046ce82cf91fc1e2ffce02ca5efcc0b5c0ab1c5ab972bf5a784fd18e"
+    },
+    {
+      "id": "a280-BSC01__50000001__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "8125e2875214ce5daffe9a4de4f3babd28c1a2bbd395d79cb24fd733f6d2d917"
+    },
+    {
+      "id": "a280-BSC01__50000002__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "0a7c308df4f837e25116f8c4a0a12ab9345a07408fe6ae95420b92404e8842b8"
+    },
+    {
+      "id": "a280-BSC01__50000002__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "0e116eb4f1902876993cb8bf3ec47172de2d2402df113102c5c5f06d611f3ffc"
+    },
+    {
+      "id": "a280-BSC01__50000002__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "00bb267497249e843eb431afba53d7aff5ba465b167b03239a884b774cfae679"
+    },
+    {
+      "id": "a280-BSC01__50000003__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "1f436067c30f5a574b94e0a81897efade5871a877931804e060aa3f768da13b3"
+    },
+    {
+      "id": "a280-BSC01__50000003__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "eabc817d8039cb2ea3423721041522e097bc25406d9079c0ede98e8e2709ed11"
+    },
+    {
+      "id": "a280-BSC01__50000003__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "188fcdec777cb41b11e6ca57b7cfb7f95c08794663467e8c49338217cc636f89"
+    },
+    {
+      "id": "a280-BSC01__50000004__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "0c73d7d2e370ba7475f8ada00e5a0261c10705aaeb029f0617a5d25b707e94fd"
+    },
+    {
+      "id": "a280-BSC01__50000004__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "eacc0f9e7f49b4ba416a1cb06aa00efe3891c1a32be92aebeb38aa5d83b0cfa9"
+    },
+    {
+      "id": "a280-BSC01__50000004__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "2676fce6a24b63b63b8e6f739ec40d3d2f7dbbcbe8b1dcd772f417a9859ed2bc"
+    },
+    {
+      "id": "a280-BSC01__50000005__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "6976ee3de6229105c606ede70c4dbce63580549d2952502cb5026fbdc6565791"
+    },
+    {
+      "id": "a280-BSC01__50000005__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "0d33c2a2ad573e09603aaae9123c6d09f6d8c4407dc5ee35cb8e601fb180f342"
+    },
+    {
+      "id": "a280-BSC01__50000005__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "05518394dac3f576db39c7c99058d792977fd9d3a49e736347ac240646c8e4f0"
+    },
+    {
+      "id": "a280-BSC01__50000006__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "008be24b5293ea8398aefe64139574e63dbf86dd1d57b10276f83a80a7859284"
+    },
+    {
+      "id": "a280-BSC01__50000006__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "a6378ac33bee12979d907d30bc6e39333ef18f85902704695ae429ac1f59e2d1"
+    },
+    {
+      "id": "a280-BSC01__50000006__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "2f9a2116c59fed68cd97a4153bad8f3242523da49f8e3f5e203b8f038a215d1a"
+    },
+    {
+      "id": "a280-BSC01__50000007__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "5b4d2f375a795e3812d77f6afe4ab8222365fdb78681ef75bca902bd47883d52"
+    },
+    {
+      "id": "a280-BSC01__50000007__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "3f5a201de877d57c663af183712527ba4abd515fa5d664ded5dcedcfd3ab81d1"
+    },
+    {
+      "id": "a280-BSC01__50000007__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "9d0263d4e090def3e28d06a4429435a45ad29bc22b03ae377d0adbff07f645a7"
+    },
+    {
+      "id": "a280-BSC01__50000008__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "b1eef49e431069d10d6643b9d9151e76af2ca0c126e0ba8cce8434e49f2a7854"
+    },
+    {
+      "id": "a280-BSC01__50000008__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "f6cb5d2789ae01f1ed8a2c91399d2feaaba4eb1c6a58ed25d3a4b67bc5c83965"
+    },
+    {
+      "id": "a280-BSC01__50000008__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "ef7bad108c1f3016ae48cde32ebf48acc412d7937fd7a890352cef68c9e5dcaa"
+    },
+    {
+      "id": "a280-BSC01__50000009__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "4506b859f6905cd86576ca5892ee03921ee5aec252103598e5c91d34818a811a"
+    },
+    {
+      "id": "a280-BSC01__50000009__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "2b65622bda16919523f4b2eb0ce934b19c87b719b4630a8954d8575ac858e3fd"
+    },
+    {
+      "id": "a280-BSC01__50000009__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "b4f5b3b0cf5e718ac115e99da60f92648fe21bc107293be10b1e540006af3d30"
+    },
+    {
+      "id": "a280-BSC01__50000010__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "3534789c5b0d4c45b9d43a4e6b98d4a7e0cbc707bfeb582dbb27f26550beafac"
+    },
+    {
+      "id": "a280-BSC01__50000010__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "4efa0e25cdd5485330ea760e4dfa7e223e0b60a2f91d3442eced436e2c1fa7cd"
+    },
+    {
+      "id": "a280-BSC01__50000010__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "4fbfa8d98269cc3f14265b5a77e6026489a2e89071cc9363ec773efd6f31b41d"
+    },
+    {
+      "id": "a280-USW01__50000001__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "ee5d5ab187fb480fd90512f8bcddd208b68979cdc527c99ba5813b78f9816dff"
+    },
+    {
+      "id": "a280-USW01__50000001__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "02504f02ab863e21df032ff363d060661ecbc4b41b2894d796ba7c04ef16d313"
+    },
+    {
+      "id": "a280-USW01__50000001__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "64460efa74fb307ecab30a6af8f88cb4ecf90d4aa3173424b574e78ba94b4d22"
+    },
+    {
+      "id": "a280-USW01__50000002__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "f0e85d064c57d974e6e0e31f535fc1548abba312d702455608e188ea17ffb80c"
+    },
+    {
+      "id": "a280-USW01__50000002__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "9badce14109d8f0aaa7a9679722f7dce8949709a81e3bb2b7b2628e281e3ee1c"
+    },
+    {
+      "id": "a280-USW01__50000002__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "59a7b5cb74d36b91889bf43a3804842ca8ec3d566797e58567b0aad9b772fbbc"
+    },
+    {
+      "id": "a280-USW01__50000003__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "73679da733fa9acabe2d02a75dad1122e98879c3841c877331a56540541d8558"
+    },
+    {
+      "id": "a280-USW01__50000003__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "0654a9399dc7ac4d2c6dffd1ea99caf568f88ca22af1c0c533d2c14ea1f0d858"
+    },
+    {
+      "id": "a280-USW01__50000003__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "7f3b7cc14c0394dbce16f1a8c96f0c1359790e860d7857c804ce539524ea1b62"
+    },
+    {
+      "id": "a280-USW01__50000004__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "b492b877d54981395805a9d14918c8496b93874298aceae0c2194a4ff9d33d51"
+    },
+    {
+      "id": "a280-USW01__50000004__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "ea155bc42d66a2bdca144267667bcdf66dc8015dfbad30905fde65ff2eb32d1f"
+    },
+    {
+      "id": "a280-USW01__50000004__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "48f79b70d075b4ad8a3f8ef329edc3a82d4f6f3e3db4b6fa97cdaf2f01c80435"
+    },
+    {
+      "id": "a280-USW01__50000005__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "89c4a33a0d26b9066ab301f3ed69b763ae53a3871cd2e743b7e53c5715c4ad4f"
+    },
+    {
+      "id": "a280-USW01__50000005__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "02bda21fc32584b5f6844946760e6818d37b58deac274e8cfd676938abc5ea17"
+    },
+    {
+      "id": "a280-USW01__50000005__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "7a8f67b0d542cfdd79acfc736866ce3504f13fa0057a2e25854a9a1f1e470558"
+    },
+    {
+      "id": "a280-USW01__50000006__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "ea3df9708789c1edabb4909690807c6c7d8f0bfc8fdc53ec71dad3c62acd658e"
+    },
+    {
+      "id": "a280-USW01__50000006__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "89c4ba523db3aa3672ae23cca31e4b20eb9e278d8d5290ad015baed43e947194"
+    },
+    {
+      "id": "a280-USW01__50000006__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "13a4b7d356b46ede6d0ec7ce33ec3bf96508967c8680bac4663126a4acd04c57"
+    },
+    {
+      "id": "a280-USW01__50000007__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "6a02e813deb23255ec887cb1145c4ebab224ce222b22f2d2d22229331ae11604"
+    },
+    {
+      "id": "a280-USW01__50000007__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "2aa799dceee5486da4d01089439c1e4b35b46a7f86f82c3ee68f4fb3c66b5a67"
+    },
+    {
+      "id": "a280-USW01__50000007__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "9c0fdeb1a3873b7eca83a9d67289b78f80dc43db7c4841333beb9e452ab592ce"
+    },
+    {
+      "id": "a280-USW01__50000008__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "7154669d6dee9c8818d5fb5ea30bbb6d18badc17d6b9c5d2fc4ea7b5aa8df746"
+    },
+    {
+      "id": "a280-USW01__50000008__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "e6d646ac6058f4b7f5181c25bb8bd8cb33f95d86f7cf70544c1abf1b3a38dc7d"
+    },
+    {
+      "id": "a280-USW01__50000008__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "2c6e28d58389eadcde93487a9c48b8d731b02d4f99240ae1e1da714c5a02495a"
+    },
+    {
+      "id": "a280-USW01__50000009__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "0c3e5a206a4bf3200c7c75435d59ef1e60e0e25b0b05060a937b16fd281dc5ec"
+    },
+    {
+      "id": "a280-USW01__50000009__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "3a72b79082b52ebb26e61286d494512bed3ca8834e798c1b984fc24a364c8dfc"
+    },
+    {
+      "id": "a280-USW01__50000009__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "5546450e527f3d3e193ac55738994bab6969c93fe5cc4ac2f32173d6efa791b3"
+    },
+    {
+      "id": "a280-USW01__50000010__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "533c17367f73c6d56bd48be05c04c3fa560382123248c41891d937980354c970"
+    },
+    {
+      "id": "a280-USW01__50000010__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "6fae42f0490ca725fa7dc6bba320f47f39c3274f75bc585d95e3b49dc035ebfa"
+    },
+    {
+      "id": "a280-USW01__50000010__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "8882a19cf3170f98fdfd390e2bb183dce75c8d2b53f8eb89533f48d43c42f198"
+    },
+    {
+      "id": "a280-U01__50000001__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "da923d02d38dac9bae8baccf3b4852149914e05df1fb50f20bb91718555b91ca"
+    },
+    {
+      "id": "a280-U01__50000001__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "de5396472718908911d8fb0241b95098e1c8511de710daec88150aef50b6b903"
+    },
+    {
+      "id": "a280-U01__50000001__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "075ce524c625d536f4e1aa2af64d47048add191b8a957c2ad25c222f88461c69"
+    },
+    {
+      "id": "a280-U01__50000002__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "78a556a65a4428cd34f1294f79fe408b70bacd0ed9dfb14694d56b87f030c0dd"
+    },
+    {
+      "id": "a280-U01__50000002__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "938e8677d5b510231b5896ff042a91dc76ad964465a60d76282df638e7b89d6b"
+    },
+    {
+      "id": "a280-U01__50000002__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "f3a58ae24113f54843640a250dc3133532200df4197c476236859daf3880262b"
+    },
+    {
+      "id": "a280-U01__50000003__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "e3dc37f471ef48029dbd6bf21418cd761bbd6481ea5b5372ffa2917ef5682447"
+    },
+    {
+      "id": "a280-U01__50000003__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "fb67b6571d8368c6dc4c35443f06297e4f0402581dc39fa10692c2e0759b2270"
+    },
+    {
+      "id": "a280-U01__50000003__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "d9203adec8d900fd6c4d37cca2338593f744bb0a6055ad5b049af99d1dc92c30"
+    },
+    {
+      "id": "a280-U01__50000004__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "7e8f62a3e3f6348a7e3813a4abb62b079ade5d3b12c54e19f3a482f52ff5af71"
+    },
+    {
+      "id": "a280-U01__50000004__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "12027909f285d6857f10683d3adf1e4b6d228e7e507b78be8b6bef36e2446122"
+    },
+    {
+      "id": "a280-U01__50000004__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "e1ffd58d1241e931b9975895cf76be97e17e46378c34aacbe6a807f53836265f"
+    },
+    {
+      "id": "a280-U01__50000005__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "7a69e62bb5533b2bacfa649d81054716a5cae122c52cfe161a73e9e5c1b68d6d"
+    },
+    {
+      "id": "a280-U01__50000005__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "bf0f646e46c89a38bc10ca5ae21c93cbff44acb20d40470e24a2007f6bcbdd3e"
+    },
+    {
+      "id": "a280-U01__50000005__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "9c97a2627d68d44a8c023672aa186007650204efb9dcbc9a3dbd925e88c2a04d"
+    },
+    {
+      "id": "a280-U01__50000006__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "b4ed0af7c8050402d08589dcaf402ef57e1b5371d6252ec9c8ad70f8ddec0397"
+    },
+    {
+      "id": "a280-U01__50000006__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "24179c8a8429141b6b1abe3ebe5bb23308cd4d636df8d39e366b91467ad08fe2"
+    },
+    {
+      "id": "a280-U01__50000006__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "83deb8846a88280150344893f97e62e8bd026f604223f11fc93e3931966307e2"
+    },
+    {
+      "id": "a280-U01__50000007__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "8c30f2041fd43d226dea4dcdae32135b809a8cdf9f5bacc19279816311e204d6"
+    },
+    {
+      "id": "a280-U01__50000007__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "a383575666bc888ec2146b2f2b54bfd1832d3085ee1ec905377621de1f8c5322"
+    },
+    {
+      "id": "a280-U01__50000007__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "fc370ac4017cd9ef16fbb63da8530f8eac513137571a8bc382dd1d4827d600af"
+    },
+    {
+      "id": "a280-U01__50000008__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "702b48827d1eeeccbcc6914613cd6b04ae75478e37cdfca9a562ea56b6e6b609"
+    },
+    {
+      "id": "a280-U01__50000008__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "e13ff6a0c9b484dc8984004e51c5e761c385c5af3015d83fba68253af0ecba00"
+    },
+    {
+      "id": "a280-U01__50000008__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "948a7dd618098ec35fd8ed5e30e89f8cd4ae34a202b46035714c48b4674921f3"
+    },
+    {
+      "id": "a280-U01__50000009__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "0b3204d68568db1360517171297b497858d2e69fd2e863fe9c159599d01a6777"
+    },
+    {
+      "id": "a280-U01__50000009__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "78a345905a52c84e2f61e3a9e48722217b96841499f7067fde8b3c5e15b2c009"
+    },
+    {
+      "id": "a280-U01__50000009__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "2371ee73dd9d67a184602a4ad7f40f30641cf54c37f1917e968cafdd2e7f1bc0"
+    },
+    {
+      "id": "a280-U01__50000010__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "52bf69ea887ca2812a1c4098e45c92944f89ccfed086b61f2629495fbdb08079"
+    },
+    {
+      "id": "a280-U01__50000010__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "3866666abee203df7cbfa2e75a4fd5dfafd4d8d6c7619e3ee1671ab1205f6ac3"
+    },
+    {
+      "id": "a280-U01__50000010__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "e9567ca7bdb01db1bde50d8a3daa6b198503e0711e885ff0ed0250f3073356c0"
+    },
+    {
+      "id": "fnl4461-BSC01__50000001__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "cb26e2ef8e7ffef91f0b3372baf151fa037c4bdeed6f291e50d45fd656da02d0"
+    },
+    {
+      "id": "fnl4461-BSC01__50000001__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "100459a2e8392eea34cf2e3e65025d36cc6bd1da89b2f97ded335c2ed97352f9"
+    },
+    {
+      "id": "fnl4461-BSC01__50000001__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "cac1d77b75267a284e8d43a08fac02ad833e2f7e1c8a5870e55e953bfd16d52f"
+    },
+    {
+      "id": "fnl4461-BSC01__50000002__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "149e8bf1abeee41ebf00b738815aaba78cd7472a811b743e882e99c8f33f7bc9"
+    },
+    {
+      "id": "fnl4461-BSC01__50000002__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "0ab0a20d0b51330a09ebb2c062831003bcaba056af8414288bc856c91c35fded"
+    },
+    {
+      "id": "fnl4461-BSC01__50000002__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "90003804619609626832d8c664c509459e4477e9a0629ef827f7335bcade1f88"
+    },
+    {
+      "id": "fnl4461-BSC01__50000003__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "208e6427662c8ae6ea0a128ba1b4824a2b3a91a96a6cc57aa4d60f4bf82dc62c"
+    },
+    {
+      "id": "fnl4461-BSC01__50000003__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "b26f4a6e604187d5946dd27713b127fe5a629ae2c20584d25383e0792a3eda4b"
+    },
+    {
+      "id": "fnl4461-BSC01__50000003__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "015ac7f0e4528fdaed8387e5c5dd6ce1ae518c2c1d25b8025f01d9220491a49e"
+    },
+    {
+      "id": "fnl4461-BSC01__50000004__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "1df8d21706bbbfcc60f491b27af1cb8e56c696634ce5ee1c0c66373c446f2dbb"
+    },
+    {
+      "id": "fnl4461-BSC01__50000004__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "590c00c0a78716f6d41572e462e23c0ce45e642876d3ec73d5909f085720acbc"
+    },
+    {
+      "id": "fnl4461-BSC01__50000004__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "70d1e914087da908ab3954dd39bf7c2bf6bc07df680f3c4ba944788e1e71ac33"
+    },
+    {
+      "id": "fnl4461-BSC01__50000005__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "19a283396b89bbba5c58f47347e4581d97fc68ad2914a9a074569bf63826e61d"
+    },
+    {
+      "id": "fnl4461-BSC01__50000005__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "7aa92c9cd17ff27b39199d510e0743b73732c6af3786da0253e436ae07998355"
+    },
+    {
+      "id": "fnl4461-BSC01__50000005__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "c8ef78474f3754cd69e3b61e3ad77bcd1633c20151eace20dc376a38b7c8f8fe"
+    },
+    {
+      "id": "fnl4461-BSC01__50000006__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "3e524541800eedd00a69459073e44519f6c1407aa5c44a803adc8a7ff2676706"
+    },
+    {
+      "id": "fnl4461-BSC01__50000006__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "72265d8b41ed0cd30f23e91fb1c56b21aaab7cc7a16b30efc34f81c7f05df783"
+    },
+    {
+      "id": "fnl4461-BSC01__50000006__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "c9119f3a844e2f41c7f307e168511c878c84f390f4a0ee0c028210cb730e9727"
+    },
+    {
+      "id": "fnl4461-BSC01__50000007__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "f122a682d61cc807de3a927d1440af2f3272c34857883e42a962af9f73456e37"
+    },
+    {
+      "id": "fnl4461-BSC01__50000007__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "4b7e6f4c145a8d9ea1c6d69337c8d1af7161c672b1402a9d050675687d95d347"
+    },
+    {
+      "id": "fnl4461-BSC01__50000007__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "30afb4203dfadeee29bbc5247e5bceff16dd5b9957948de4a3b2ecd5f277e1aa"
+    },
+    {
+      "id": "fnl4461-BSC01__50000008__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "a6ca137b98f08f5d2d49ecb1da6d0b69c51d1de5362ccdc14569a3af59ef13b8"
+    },
+    {
+      "id": "fnl4461-BSC01__50000008__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "44740035ef10afd35ede3c4bceaca5dc5311bc723989bbbc208895485374853a"
+    },
+    {
+      "id": "fnl4461-BSC01__50000008__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "b520c8ed39456c978c15520b3c37f912bdec73133c4bb2f8c0782d3993a891d9"
+    },
+    {
+      "id": "fnl4461-BSC01__50000009__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "a71d30b1eb9942582a60807ae28372bba79b2cd2a75ef00acb64cd38e54b373d"
+    },
+    {
+      "id": "fnl4461-BSC01__50000009__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "af13c11c8734b2d26b5e5ef356dec768f0b43ede3a1e7ea20f2264ed96103ec3"
+    },
+    {
+      "id": "fnl4461-BSC01__50000009__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "e6b6770b8ac3cb8bb74b27b6159114f9881eb0223faa4f867faaffb560c6fdb0"
+    },
+    {
+      "id": "fnl4461-BSC01__50000010__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "785054400ebb3c0fe44ab407420b86c44125e742b33b930c66749d149f31972f"
+    },
+    {
+      "id": "fnl4461-BSC01__50000010__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "bd3351c24caf1682237ac007969535eae08cfbf67496720b1b6e0bc044334dfb"
+    },
+    {
+      "id": "fnl4461-BSC01__50000010__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "f63bcb8a4359ec5e76ee4d0df5312b410d408f042ac0f91b460417b5d4a660c0"
+    },
+    {
+      "id": "fnl4461-USW01__50000001__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "71fd74d9c601a559f5276d0372736dc468be985346b3e34ccd18b60a46fad74f"
+    },
+    {
+      "id": "fnl4461-USW01__50000001__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "df4b898d9b72a38d3a5456ab2ca03a6883fd1b713ec5b32a375b8961d512c9b9"
+    },
+    {
+      "id": "fnl4461-USW01__50000001__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "835145a397ff6b7d065160f51782e842dcb50e8c4c2aa1999a31e1d17d6b3e3c"
+    },
+    {
+      "id": "fnl4461-USW01__50000002__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "49c2b6dec0c56c476ea9cbec6983f2f17c561065ac5898b03d145098d928375b"
+    },
+    {
+      "id": "fnl4461-USW01__50000002__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "a4c6428295527d750e54ee701d64d2fe80338e079c8cd21a593b01d60d333340"
+    },
+    {
+      "id": "fnl4461-USW01__50000002__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "5d97102fd299257f6525abcb0828170166ffe84c28deb820e104b0202e9fbca2"
+    },
+    {
+      "id": "fnl4461-USW01__50000003__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "487613fd079a2360cc36408ee697742f21f2b295882c5cf7d9dbb4667ad5a298"
+    },
+    {
+      "id": "fnl4461-USW01__50000003__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "d1c6d0dd1596727bf4f6e876a6986bf2065a01677cb8b43421b77a394f7f723a"
+    },
+    {
+      "id": "fnl4461-USW01__50000003__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "56b52ea169f9b6db72adab28403a75af428cb3a245c0e692895cb7c24c139a3e"
+    },
+    {
+      "id": "fnl4461-USW01__50000004__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "f4af184bc01cd277067870fc94e99b331254c99609ea1bdde911f1051878ac28"
+    },
+    {
+      "id": "fnl4461-USW01__50000004__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "832c793530c4e3fda68e2af289775df61b0e0ab663a1baf0e7d1e624db170a00"
+    },
+    {
+      "id": "fnl4461-USW01__50000004__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "c8caf1b03b06ceb0b73c3d3cc865c9c0a1eef86b75dcf8b1c7785acfb9e955b1"
+    },
+    {
+      "id": "fnl4461-USW01__50000005__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "d466b39332e91ae9d57d4cae4a2f74401d6d3ddd046a65a1e8711ccda01c4b21"
+    },
+    {
+      "id": "fnl4461-USW01__50000005__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "60485344be04dc04ab3d69e481dc917fc7c5f4cbb4630cda85cbc8eefb9611b0"
+    },
+    {
+      "id": "fnl4461-USW01__50000005__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "a705c9b01f4dccd25df9a77d3a56dfa35179223cfdc98db321afdc140cda2a9b"
+    },
+    {
+      "id": "fnl4461-USW01__50000006__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "7dae75f2cf16175c868037516e0232c319e64636b7d9e5d3601271de1709718b"
+    },
+    {
+      "id": "fnl4461-USW01__50000006__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "de2fb1007bc7f16e0db2dcb18f3f9e4bc8dd012e630ecc6121c52e76daf07a34"
+    },
+    {
+      "id": "fnl4461-USW01__50000006__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "c8801debf201c2abaf858e7dd6a41d10859e4030f5c389c2cd06f4f8a1015c17"
+    },
+    {
+      "id": "fnl4461-USW01__50000007__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "35c76c33bd02fedd3d3966c76850f4a264d24d85859744a2f388f4de5a5aa672"
+    },
+    {
+      "id": "fnl4461-USW01__50000007__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "f487275fa2f171c89ec37b7372b8e749b117da5bed2eca08526cc4c41bfcec4d"
+    },
+    {
+      "id": "fnl4461-USW01__50000007__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "99b492c8d32916ac050fefb231229790b794dccbd401e4c8a79e9c4781747d0c"
+    },
+    {
+      "id": "fnl4461-USW01__50000008__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "3c68b2b68749287be43e777ad1e4c70d01b9f600b31137013200cafbc55c2ea4"
+    },
+    {
+      "id": "fnl4461-USW01__50000008__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "eb1ed0302388147548160525297c74653eef6551a8837fd4022e4a7488dbb7c7"
+    },
+    {
+      "id": "fnl4461-USW01__50000008__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "90526c6d5d7140406d9262f129a12fdf3e5c1de7385d8b91f3c8f6bca86d901d"
+    },
+    {
+      "id": "fnl4461-USW01__50000009__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "b7dbdbcb7f961794c0478ab5ed4c4b14ba147dd8e2523535f8e201226d0e27bb"
+    },
+    {
+      "id": "fnl4461-USW01__50000009__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "2cfa0023c9ee0fc2cea4a25c84a69ddbf173ab829d1db9c9ce266e64fc0f7931"
+    },
+    {
+      "id": "fnl4461-USW01__50000009__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "637d5babfdd24887026ee38d29ca44079cc3c53f38e4d59e91247789d3368e93"
+    },
+    {
+      "id": "fnl4461-USW01__50000010__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "28573e33cb2dea883824cbe05eca992d2f3b6caa8affd645f6a24694fff6ae56"
+    },
+    {
+      "id": "fnl4461-USW01__50000010__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "757049f40518fcb485452d79d9bc9a2352bb7397bfd702957e58c141e5abc834"
+    },
+    {
+      "id": "fnl4461-USW01__50000010__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "54ebf8b7df170468316130a5d0032ac0c718c5a3b70f14d2ac57a94738dec7be"
+    },
+    {
+      "id": "fnl4461-U01__50000001__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "3fdafbaa2e0a0e828fe1440e313308d8c812e7c9c11ae8cde69da90a3f13f521"
+    },
+    {
+      "id": "fnl4461-U01__50000001__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "84e224d12f6f87c64386406cd77721216b7a11fe745ccdae65b71fac384b06b8"
+    },
+    {
+      "id": "fnl4461-U01__50000001__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "5ef7fc30c7381a437d3092d5691ab73e57b08646229dfc923fe3ed49cca18efe"
+    },
+    {
+      "id": "fnl4461-U01__50000002__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "d9d108c96adc71c0d53f0d3ad1dc7b9836fc511cfae702c3791b4a5e37319555"
+    },
+    {
+      "id": "fnl4461-U01__50000002__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "d74e6e6207e683671ee229cf8058cf368a0572698fe1877637ce5a55bfc045bb"
+    },
+    {
+      "id": "fnl4461-U01__50000002__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "69bbe07c751f970921f5258cca0a90df485fdc91014abd2fbf6d18b27bdd5920"
+    },
+    {
+      "id": "fnl4461-U01__50000003__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "1c28a165d2d005e8519009de16cbffcaf25fd4c63b2f2b7598a9087d37512225"
+    },
+    {
+      "id": "fnl4461-U01__50000003__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "f0af3e453112e49455279dc51603e2c9de56b89f15b49acc255b1031db32d8d0"
+    },
+    {
+      "id": "fnl4461-U01__50000003__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "9c6da8f8766592a091bd2f6ffec28be85a19ced8b0c134f082aa620a51d7ecb2"
+    },
+    {
+      "id": "fnl4461-U01__50000004__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "f85c71f323d7a8a0f259f7b5c5e45403c71669e37523b52ac1fd14ae584f879b"
+    },
+    {
+      "id": "fnl4461-U01__50000004__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "8c8e7b576e20790008149c93c1455639e22eda7602472740c77b958bb7658915"
+    },
+    {
+      "id": "fnl4461-U01__50000004__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "ea1b4a636397a10f0e8c08a0a703b0f4e6328828a2770a2559cefdfb196e0af5"
+    },
+    {
+      "id": "fnl4461-U01__50000005__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "1b8a0b067d34af512a15b01e8c75869ed3a4d2caaf7138af5763227c10b6a0d2"
+    },
+    {
+      "id": "fnl4461-U01__50000005__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "266029dfb1f8f3e1fe4d77ccadfbf1d639510f6bf15511326ad7443b124a65e5"
+    },
+    {
+      "id": "fnl4461-U01__50000005__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "6aee55ad0a673e783457ae019ffb6abae06a0de6bf2a49a6d12632fa15cbc4d5"
+    },
+    {
+      "id": "fnl4461-U01__50000006__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "e0779a0cb98f3632fa9775647d6202d059a3e8a933d15e2ec80f26ba6caab7ce"
+    },
+    {
+      "id": "fnl4461-U01__50000006__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "7ec6dacb26402269e93d62db85041235295a53ac359d885a3c6620876560ff23"
+    },
+    {
+      "id": "fnl4461-U01__50000006__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "9b234af8c854e74b7db6554b207d24619fe7530e08e83d63e0862f8579929f81"
+    },
+    {
+      "id": "fnl4461-U01__50000007__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "5480e900901b7ed362182a62b2dea859185e95042705008d1455992d0ad7e581"
+    },
+    {
+      "id": "fnl4461-U01__50000007__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "ca1e532d151c7a05f641c0c25ff8425b415a05621f6367e856126bf9a255151b"
+    },
+    {
+      "id": "fnl4461-U01__50000007__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "542448dc20c84066d5f7eaa528bc1c4c4b3c9a2f13085712f47b31829f889095"
+    },
+    {
+      "id": "fnl4461-U01__50000008__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "a4db7cf821720974b33375205dc7f1896dca32c242ca573c0ac05a211910c2a5"
+    },
+    {
+      "id": "fnl4461-U01__50000008__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "dcd48b5ab06cd0b542be197c88bf03ee94e42ae78ea8b8cdeb9dee63d641e9ae"
+    },
+    {
+      "id": "fnl4461-U01__50000008__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "d339d8f0a754f8ae0b7d73d5d8249b8c2e3f5c1333011cb9a557505158284e20"
+    },
+    {
+      "id": "fnl4461-U01__50000009__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "64bd055478afd974c391265f0ee9b6c310a1b20787358e0fefee13b7191af68c"
+    },
+    {
+      "id": "fnl4461-U01__50000009__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "09fd4d8711395a8a05d2c70f725e47b8e48277b3a6aaf283961c245022d660da"
+    },
+    {
+      "id": "fnl4461-U01__50000009__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "9fd463fbfe1518e4f8a14185f42cff831f4845d0c974441b56c21fe80ae0dca3"
+    },
+    {
+      "id": "fnl4461-U01__50000010__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "e0e5cc858b684dfec4255c55925b490477f6db1acbf8b602b50d4634b72648e6"
+    },
+    {
+      "id": "fnl4461-U01__50000010__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "5e7a467d826d129c2aa24f6e26c6fdab3a3dd8aa85f19409ebb5854b164f95cc"
+    },
+    {
+      "id": "fnl4461-U01__50000010__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "40caecb2a543cae082e0e3d814de8961b66c5c8ec734b7fa4ac08a272a736116"
+    },
+    {
+      "id": "pla33810-BSC01__50000001__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "b7728ebe6d82adeeb639fb1b28cd67f07607f43f934b222bc48d178d01f98938"
+    },
+    {
+      "id": "pla33810-BSC01__50000001__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "17389ff52dd187b03b94ac8df0ac1a3f8015e5af1fb79d02396c0c301c9177d2"
+    },
+    {
+      "id": "pla33810-BSC01__50000001__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "e95bd3eb48093e98490e043182ce51291634a774444d6e0fe37f3df593483186"
+    },
+    {
+      "id": "pla33810-BSC01__50000002__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "c057ad0460b8263be3b323ad2fd39d870865d5a2e561807ab69148ddb7b93f0d"
+    },
+    {
+      "id": "pla33810-BSC01__50000002__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "4a214c7a6bd08603e6dc8cc2fb82c65ab42a3ad1f8791a294e3fa94626ce0cb1"
+    },
+    {
+      "id": "pla33810-BSC01__50000002__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "5045ca74945ccef51794acdabffdea8c85a42752145530bb7c1a6ce5d15e6b6c"
+    },
+    {
+      "id": "pla33810-BSC01__50000003__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "bda23536a7862d3f2c532b79cc4e6e75af9515aea871ec159e76244788c1b7e1"
+    },
+    {
+      "id": "pla33810-BSC01__50000003__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "cbc55952efadf84f5ea642bfb66da3f523da23d6b4db275fd1d3208223d77fc5"
+    },
+    {
+      "id": "pla33810-BSC01__50000003__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "2f07c503b405887085bdffc131300de2327bbb2b8aff864c9446a2743fc030d2"
+    },
+    {
+      "id": "pla33810-BSC01__50000004__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "00d7666db722f1358629bd8d9c79e6c136a6e377e568f9f74ac8d915d85f24e0"
+    },
+    {
+      "id": "pla33810-BSC01__50000004__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "00bb43295cef09a6411297ea4e6ad3ae487e8ce36d26d6954efaa6c984908d00"
+    },
+    {
+      "id": "pla33810-BSC01__50000004__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "796864083aaf986b8bc7cb93e3ac4590ac2f7507bacfaa5e7cc12e0b56cfb1d3"
+    },
+    {
+      "id": "pla33810-BSC01__50000005__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "001d3a23e52535126e75845c6c3fb7e43d7091c044be4d587992ec300def9075"
+    },
+    {
+      "id": "pla33810-BSC01__50000005__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "017f04ea89b78824b02f16d551137034e94718c01ff7e2520201ebf1a62e52e3"
+    },
+    {
+      "id": "pla33810-BSC01__50000005__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "7f8e84c3efe3855851c0647f7db0bc3984ded9c8213832618f721a226c1ef084"
+    },
+    {
+      "id": "pla33810-BSC01__50000006__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "b2f4f94f91cfe611d1a45a8731a5186ea970c700daaaac799d568230d59b2ef4"
+    },
+    {
+      "id": "pla33810-BSC01__50000006__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "7ba99fa83f7e56e5ebd047d595f9e77d127bac945a306b6d7fb5ef248c3d70a8"
+    },
+    {
+      "id": "pla33810-BSC01__50000006__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "65296c41c23c4988dff667dedc080227c6fd675a17f9fca1e7ca7a08c4b5675e"
+    },
+    {
+      "id": "pla33810-BSC01__50000007__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "be4fdb9d4089d04caf50d1c30dc819010641e57a1a1c1d7c4f3cf34e52ec6ab6"
+    },
+    {
+      "id": "pla33810-BSC01__50000007__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "1ad71773de07c5e8a97fb3262346fe9f77e848be398f2042b19923528d725e69"
+    },
+    {
+      "id": "pla33810-BSC01__50000007__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "cf57bd5aee21966857e53b3aee38e45ed3aaafcf6c8a0d1b445694600e6efc08"
+    },
+    {
+      "id": "pla33810-BSC01__50000008__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "75a8895d98f9f81ef7e104708134e3fdde682eb9cbcc840bc9aba16d5ebe229f"
+    },
+    {
+      "id": "pla33810-BSC01__50000008__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "92ca7de5f85041f7b944a195310b48febcc597a8e76ae977ab79b766916ae3f0"
+    },
+    {
+      "id": "pla33810-BSC01__50000008__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "b7ad82d9ffaf0b696373b7763f89b63dadcd071c81622326864b7bda4705752d"
+    },
+    {
+      "id": "pla33810-BSC01__50000009__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "b6d6423c2ef0f969b3b5c173cfb28ebe2d8da522334a6e3523843389d97095f8"
+    },
+    {
+      "id": "pla33810-BSC01__50000009__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "4190021ec1124bd652fe71825bf4bef13333991fbca829090e06133ebe3222dd"
+    },
+    {
+      "id": "pla33810-BSC01__50000009__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "d5f1a106587e27ff68fdd3d459d81634c39f522807845b4db8416ce7427820ff"
+    },
+    {
+      "id": "pla33810-BSC01__50000010__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "ce40ac6f7cd86b1e73968861ec627667bf8a18907fc3d0e27a5c3ac54aaccda2"
+    },
+    {
+      "id": "pla33810-BSC01__50000010__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "dc74ee592b517dc48264e45dd5c28929cb4cd97dafc8448b96fe268e449653ff"
+    },
+    {
+      "id": "pla33810-BSC01__50000010__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "f8371a91c579f5d3b4e8dc75b42ef9e5b288a71d546b1bdd8286df82fe8054fb"
+    },
+    {
+      "id": "pla33810-USW01__50000001__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "ab4bee583ea46a412e71da2b5ac415c59c85094988179e31c686a50e8f6d110e"
+    },
+    {
+      "id": "pla33810-USW01__50000001__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "24b2e43ff37c2ce793278ee67eecfc5bbee57c331c03d6cff04b98a7146346ee"
+    },
+    {
+      "id": "pla33810-USW01__50000001__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "40b4d43705e4bd30f8ea738a2db63c662f5161c9a5d9f6050d3c044d2e5222ae"
+    },
+    {
+      "id": "pla33810-USW01__50000002__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "b8577046f8ea49a7bdcc691b7b22026f4b604cec3bfbb8763341b81f707aaf8a"
+    },
+    {
+      "id": "pla33810-USW01__50000002__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "b1d228ecbd732c94fbdb83d848b3540d41c0ac2838e6acc02f8712113adbc1d9"
+    },
+    {
+      "id": "pla33810-USW01__50000002__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "0c89a231db421e8e0089dd4b224616c98a8a279df2dd0398aca6faa26c0bde2b"
+    },
+    {
+      "id": "pla33810-USW01__50000003__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "bd42c3b6cc83445c4a7b59f3b97745313140248b8a5acf9849a2d8b8534b3b45"
+    },
+    {
+      "id": "pla33810-USW01__50000003__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "c7b0a2e3fac87ffa2dafd17066641116f7d71cb7b12577348cb6087e51f14be0"
+    },
+    {
+      "id": "pla33810-USW01__50000003__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "ff6d877a850da8bdc0a1c158c892f178468de371f52ff2354a37df10a868d0ad"
+    },
+    {
+      "id": "pla33810-USW01__50000004__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "d36dae60720bec89586a7004e273e649ef8d2a6610ab0bd22edd8b8cbff3345b"
+    },
+    {
+      "id": "pla33810-USW01__50000004__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "8265363fa3b5c097ec8afcecbe699c12a19be006631b6bb8eece385fe4d622e4"
+    },
+    {
+      "id": "pla33810-USW01__50000004__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "833967ac8ae527cd06b9b9c614b295e8d3c27386145cc6eac076148b81567f03"
+    },
+    {
+      "id": "pla33810-USW01__50000005__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "86fd021db98b6d2a8e822c8cb91765b4e82c26f48283f3c998374231dfe4e0dd"
+    },
+    {
+      "id": "pla33810-USW01__50000005__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "549b36c4da45a9875b14323581236af403c98a23d6067ee138e4c109096958ff"
+    },
+    {
+      "id": "pla33810-USW01__50000005__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "37c5f830d09fc15b120550de7d87e503220d8255d3600989f89a75ca72927edb"
+    },
+    {
+      "id": "pla33810-USW01__50000006__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "907fb8b6a9039ba5c097fc115c407aa8c2068c45096faca2747ee5ba186471ce"
+    },
+    {
+      "id": "pla33810-USW01__50000006__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "048ce74943a3717858e751f96164b812ff2dd2f43cbd0c5471f18e537f6704f4"
+    },
+    {
+      "id": "pla33810-USW01__50000006__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "b2a15a8801416714f5f05e432b3e7ed896f062d90b648865cd578c14611c61f5"
+    },
+    {
+      "id": "pla33810-USW01__50000007__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "61cac9083b94c678a5495ce7236bd0ffb7947aec70e5dca5ad77ca00f480394b"
+    },
+    {
+      "id": "pla33810-USW01__50000007__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "0b57705f2fa4b24a760510e7ce95c95dd1c185e3b843a430db96f2d7c600c940"
+    },
+    {
+      "id": "pla33810-USW01__50000007__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "b2f40ebe518cb3de758b2fb0cae4336e9cf9a53871de824d830c5a79b569db18"
+    },
+    {
+      "id": "pla33810-USW01__50000008__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "b912b714555117fa6cde0c5b06c5e40a64cf329a7f33a55bdce11a72991e1d5a"
+    },
+    {
+      "id": "pla33810-USW01__50000008__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "2942dc362930cc34c9d88536e7747a0943fcac6ea206c9683f23dc97d68672d4"
+    },
+    {
+      "id": "pla33810-USW01__50000008__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "0fb32be57af08ab8943e78b7ec354126d1d1248259530efe69de384135d436ae"
+    },
+    {
+      "id": "pla33810-USW01__50000009__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "2d30718795e21b95579b0447da6af7985d9a3447368d039418b70c6400ddaf22"
+    },
+    {
+      "id": "pla33810-USW01__50000009__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "3e5fc47d87464a769ca912d069781f8842771d95aa8e349686ce03bae189dfef"
+    },
+    {
+      "id": "pla33810-USW01__50000009__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "fdadd84d2cf24cac290dceaf1b1d93b733e02fb8857664085c41b2eab3f16923"
+    },
+    {
+      "id": "pla33810-USW01__50000010__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "f23d5e0afcd8b7b0c3af7bc7dd84e408a6828e0c3076b69ded9e1bd38c061aad"
+    },
+    {
+      "id": "pla33810-USW01__50000010__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "671deb0f1ef99837e07a969a72d56fb06629765dfafc986cbe885b50ec5fa880"
+    },
+    {
+      "id": "pla33810-USW01__50000010__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "d0f30f8ffdc2ea654a2b4cc5c09e71f0a2734eebe6236384879e6fa85399bc86"
+    },
+    {
+      "id": "pla33810-U01__50000001__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "69b678023fb514cd40dcbe5374482f5926d1d4eef533304a23f3e84d3d427038"
+    },
+    {
+      "id": "pla33810-U01__50000001__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "dcc05ebebb61b7585df5bbc99f23adc3d9c9822743af802c60e5d6631c6ca8f8"
+    },
+    {
+      "id": "pla33810-U01__50000001__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "5c9606e73c4fb1956a75c81b909596f9dc62c035c427580b979942ecff9106f8"
+    },
+    {
+      "id": "pla33810-U01__50000002__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "40497405c14577d041bc4e0d1c52d719b6529f42682cfefcf6dbef9a5710e2b1"
+    },
+    {
+      "id": "pla33810-U01__50000002__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "bfeba2078fe68eeff05896c4a087cae860b12d440e35b35eb92ef913d914e595"
+    },
+    {
+      "id": "pla33810-U01__50000002__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "dc19bb80f7554bd7058de733e5fde7ed46e8d57b58a607101e3bc751364e6dde"
+    },
+    {
+      "id": "pla33810-U01__50000003__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "dea4c96e552d5b939a49e7be74039b85f0654e68afc05487de1285dee2725a41"
+    },
+    {
+      "id": "pla33810-U01__50000003__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "7c7f24b65c57472d77a4e049c5f6b88dde72ee34480678347649e3693a051425"
+    },
+    {
+      "id": "pla33810-U01__50000003__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "aef6282d391ce539d3db22d3020ab973b60bf4fc1fac92f0a671c4fb44c2eb28"
+    },
+    {
+      "id": "pla33810-U01__50000004__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "a1af70186c754182d774c4bee46c7a45d004b45a64653273b248687a4b9e531b"
+    },
+    {
+      "id": "pla33810-U01__50000004__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "68cfaec61625b6265ce606a17f48afbb3313a00ce990ac235641b75a1fa3c96b"
+    },
+    {
+      "id": "pla33810-U01__50000004__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "9d8446daf0f0c99ddd930096f188993dc89dcdb71c1d862bd3b68d3f5372ee83"
+    },
+    {
+      "id": "pla33810-U01__50000005__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "c7357de9c5563f1df73a038286d7d70e71631f4c1e85c3a067afbc5ec880c411"
+    },
+    {
+      "id": "pla33810-U01__50000005__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "2814fbae3618a6a42cba7ce7fe6e4fc7db9a70093b07428fb4aa5ee6ece3da72"
+    },
+    {
+      "id": "pla33810-U01__50000005__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "4595bd7e6ddf1083a45228f596c677c3017fa4682c950470b4a45b0da5698db2"
+    },
+    {
+      "id": "pla33810-U01__50000006__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "8e4459a1d16f4931018d97f5e97e9262d27bb894a0ef476dc71698f8ee1d0112"
+    },
+    {
+      "id": "pla33810-U01__50000006__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "79ef475944d8a2f14d7d9d91a9c39d2b93fcead5196a3972653bc8ffebf095a6"
+    },
+    {
+      "id": "pla33810-U01__50000006__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "97656e809abab628c62dd9801039611704682df01086f288049a536cbc81e760"
+    },
+    {
+      "id": "pla33810-U01__50000007__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "f150c91b9add2f5e43f2040b52cfcb52b866072a2b08d0ab6687dd233a3ed314"
+    },
+    {
+      "id": "pla33810-U01__50000007__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "f1662ee41e62b708317a58c8f12efee0b30e5d8689a6c1ddda94d3c78d42af56"
+    },
+    {
+      "id": "pla33810-U01__50000007__inversion",
+      "reevaluaciones": 4,
+      "solver_sha256": "5de74ab9e171659f05aa6be060d910a34bb79079775207db7e8039a82e0c7dab"
+    },
+    {
+      "id": "pla33810-U01__50000008__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "fb43196cc0c6af8ba06dcc9858fd8c79f63c51d84f4e305d5bc40d43331ae554"
+    },
+    {
+      "id": "pla33810-U01__50000008__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "72dac3536f4e35a573862f17d1211af4c7adc0ebcb403867ef8d8f822c6b0f88"
+    },
+    {
+      "id": "pla33810-U01__50000008__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "3c679f275827f0d3e9e56bdefb9892c838f88d52f0097708f238be4aebea1d30"
+    },
+    {
+      "id": "pla33810-U01__50000009__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "6df758a6f6e70d7eba5bf468002beec9226c006b18dc29b8fa37a6f6e7a78adb"
+    },
+    {
+      "id": "pla33810-U01__50000009__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "85b900f9e7d16eb2f63440b5b538b9ea0e1f0b64b65aacf0a4b7909e2ccc2b1e"
+    },
+    {
+      "id": "pla33810-U01__50000009__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "98c49c4571e72af77249e5686d06e9833cf2da4ea30194ef34ea9c068bb8ba3a"
+    },
+    {
+      "id": "pla33810-U01__50000010__inversion",
+      "reevaluaciones": 8,
+      "solver_sha256": "5d9d11afce16677879c29d308e4359b8ef801be94fd5ba9d9ced79254a648932"
+    },
+    {
+      "id": "pla33810-U01__50000010__residual",
+      "reevaluaciones": 8,
+      "solver_sha256": "d2d72ab268b370a19506234dcf7d247354ab34ee2d9d7194b342f164e2762641"
+    },
+    {
+      "id": "pla33810-U01__50000010__b8",
+      "reevaluaciones": 4,
+      "solver_sha256": "918b4a410488cfd8041de054c051db64bd400a35dd927abccab7140f924a5ad6"
+    }
+  ]
+}
