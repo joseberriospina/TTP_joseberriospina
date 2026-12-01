@@ -1,0 +1,73 @@
+--- a/mi_codigo_a_mano/experimentos/nocturna_rl_b8/autoprueba_nocturna.inc
++++ b/mi_codigo_a_mano/experimentos/nocturna_rl_b8/autoprueba_nocturna.inc
+@@ -27,3 +27,18 @@
+             check(nuevo.actualizaciones==1 && abs(nuevo.q[0][nuevo.accion]-reward)<1e-12);
+         }
+         check(perfilesVistos.size()==14);
++        for (const string name : {"avance_residual","inversion_mochila"}) {
++            Impulsos enLinea, congelado;
++            congelado.congelarValoraciones=true;
++            for (auto *a : {&enLinea,&congelado}) {
++                a->modo=name;
++                a->perfil=perfil_n(name);
++                a->h0=100.; a->c0=100.; a->inicio=1; a->accion=1; a->pendiente=true;
++                check(a->elegir(3,0,.8,.1)==0);
++                a->cerrar(128,104.,104.);
++                check(!a->pendiente && a->visitas[0][1]==1);
++            }
++            check(enLinea.actualizaciones==1 && enLinea.q[0][1]>0.);
++            check(congelado.actualizaciones==0 && congelado.q==decltype(congelado.q){});
++            check(enLinea.elegir(3,0,.8,.1)==1 && congelado.elegir(3,0,.8,.1)==0);
++        }
+--- a/mi_codigo_a_mano/experimentos/nocturna_rl_b8/credito.cpp
++++ b/mi_codigo_a_mano/experimentos/nocturna_rl_b8/credito.cpp
+@@ -46,7 +46,13 @@
+         for(int id:objetosRL.ids){auto t=s;t.seleccionados[id]=!t.seleccionados[id];auto v=evaluar_solucion(i,t);guardar(out/("candidato_"+to_string(k)+".txt"),i,t);objetosRL.observar(id,s.seleccionados[id],v.gananciaNeta-b.gananciaNeta);if(k)ev<<',';ev<<"{\"indice\":"<<k<<",\"id\":"<<id<<",\"delta\":"<<v.gananciaNeta-b.gananciaNeta<<'}';k++;}
+         ev<<']';objetosRL.resumen(out);if(k!=4)throw runtime_error("Sin cuatro propuestas fisicas");return 0;
+     }
+-    if(argc!=18)throw runtime_error("Contrato SelectorB8 incorrecto");
++    const bool congelado=argc==19 && string(argv[18])=="--congelar-valoraciones";
++    if(argc!=18 && !congelado)throw runtime_error("Contrato SelectorB8 incorrecto");
++    if(congelado && (string(argv[1])!="padre" || string(argv[8])!="-" ||
++                     string(argv[9])!="0" || string(argv[12])!="0" ||
++                     (string(argv[17])!="avance_residual" && string(argv[17])!="inversion_mochila")))
++        throw runtime_error("SelectorB8 congelado solo admite una corrida completa desde la inicial");
++    selector.congelarValoraciones=congelado;
+     string modo=argv[1];Instancia i=leer_instancia(argv[2]);fs::path out=argv[4];
+     if(fs::exists(out))throw runtime_error("Salida existente");fs::create_directories(out);ttp_clock::salida(out.string());
+     unsigned sem=stoul(argv[5]);double segundos=stod(argv[6]);long long it=stoll(argv[11]);
+--- a/mi_codigo_a_mano/experimentos/nocturna_rl_b8/selector.h
++++ b/mi_codigo_a_mano/experimentos/nocturna_rl_b8/selector.h
+@@ -47,6 +47,7 @@
+     long long cambiosAprendidos = 0, equivalentes = 0;
+     bool pendiente = false;
+     bool progresoLento = false;
++    bool congelarValoraciones = false;
+ 
+     bool activo() const { return modo != "off"; }
+ 
+@@ -197,8 +198,11 @@
+         const double previo=valor;
+         if (completa) {
+             auto &n=visitas[estado][accion];
+-            valor+=(r-valor)/++n;
+-            ++actualizaciones;
++            ++n;
++            if (!congelarValoraciones) {
++                valor+=(r-valor)/n;
++                ++actualizaciones;
++            }
+         } else ++incompletas;
+         traza << "{\"evento\":\"cierre\",\"k\":"<<decisiones<<",\"iter\":"<<iter<<",\"h\":"<<h
+               <<",\"c\":"<<actual<<",\"completa\":"<<completa<<",\"r\":"<<r
+@@ -221,7 +225,9 @@
+         f << setprecision(17)<<"{\"modo\":"<<comillas(modo)<<",\"escala\":"<<escala
+           <<",\"decisiones\":"<<decisiones<<",\"actualizaciones\":"<<actualizaciones
+           <<",\"desvios\":"<<desvios<<",\"incompletas\":"<<incompletas
+-          <<",\"cambios_aprendidos\":"<<cambiosAprendidos<<",\"equivalentes\":"<<equivalentes<<"}";
++          <<",\"cambios_aprendidos\":"<<cambiosAprendidos<<",\"equivalentes\":"<<equivalentes;
++        if (congelarValoraciones) f << ",\"valoraciones_congeladas\":true";
++        f << "}";
+         if (!f) throw runtime_error("ImpulsosB8 no guardó el resumen");
+     }
+ };

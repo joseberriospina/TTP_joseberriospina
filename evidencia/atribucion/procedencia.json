@@ -1,0 +1,1481 @@
+{
+  "fecha": "2026-11-30",
+  "sistema": "Ubuntu 22.04.5 LTS",
+  "compilador": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+  "cpu": "Intel(R) Core(TM) i5-10400 CPU @ 2.90GHz",
+  "flags": [
+    "-std=c++17",
+    "-O2",
+    "-ffp-contract=off",
+    "-fno-fast-math"
+  ],
+  "puestos": 6,
+  "segundos_TS": 596,
+  "tope_pared_s": 600,
+  "corridas_nuevas": 180,
+  "corridas_reutilizadas": 270,
+  "reevaluaciones_linux": 1356,
+  "pared_maxima_s": 596.6790538780006,
+  "plan_sha256": "4b035641bb7088e5a479bf8e7bd97370b5daab93b5926616104c992bcd21c50f",
+  "paquete_resultados_sha256": "c726acd82f82e41b2566bcd8bb2ffa1b8b69d0ab471f9cd531733f8eca959b14",
+  "binarios": {
+    "b8": "c18c7d221324ba2a0a626485de3008c2fc10a967f68e1c4a109060bca3b6a616",
+    "aprendices": "54ac8268638857642a45d20967f01028388ca24272f802a357b5da89a26c1d59"
+  },
+  "fuentes": {
+    "mi_codigo_a_mano/experimentos/nocturna_rl_b8/autoprueba_nocturna.inc": {
+      "anterior": "f6c2df34a557c295593ff3a8289abea67cfc29fcaa085bc066ad04dccb2748aa",
+      "contraste": "a9d81b05e1988335d20e578730a79ab3cffa18a096b6adab6da74bb35313b90c"
+    },
+    "mi_codigo_a_mano/experimentos/nocturna_rl_b8/credito.cpp": {
+      "anterior": "caa7ed1d312483ec8efcc7ea9f43f913af011d6077a93fe09690c3a1eeebd883",
+      "contraste": "a011c84891b5f774e9ccbac9ea99f4a3003100d1ab382e825d6605f87ec63836"
+    },
+    "mi_codigo_a_mano/experimentos/nocturna_rl_b8/selector.h": {
+      "anterior": "0678c3f3c45377d224b28f4ac02ee5be5a90190cd2b86f814ee5474cf684a3f7",
+      "contraste": "8aafb9fb3afd80d73e3bb0376163c7216a28f6e8e85d517d69feddfdca4cebfb"
+    }
+  },
+  "corridas": [
+    {
+      "id": "a280-BSC01__50000001__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "04f668a1b6095449998ffe44b5b955bd944402e2542d9acebe63b5742df703c0",
+      "validacion_sha256": "c70397a3053462c72ffbfccb3216d7604e809935bd13e851b4908d02e728ceef"
+    },
+    {
+      "id": "a280-BSC01__50000001__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "cb14891bb9d2730b6e58ca88562039d0767a633460776aa18fa443024ad36b9a",
+      "validacion_sha256": "e2e93da69e128edb326023084e53edbb9ae3b0c90e1e48593d01a2b5a4e640aa"
+    },
+    {
+      "id": "a280-BSC01__50000002__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "4e5df36e7f96b17d18734d6e9cf1c82de8e89af403520df44bfc791ed493521c",
+      "validacion_sha256": "5e7b3998e9bbc28f63ffa0153fae099e0a66ea17950f5ec4812e68e098619c4d"
+    },
+    {
+      "id": "a280-BSC01__50000002__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "eaaf6cb54bbbe56b81b40bd25a3825342a1bec2b6ac4a050f2c7098bd65356d1",
+      "validacion_sha256": "72081f91ac25f801b5a566a70d0380f02466195654cf00e2772358ab278a334a"
+    },
+    {
+      "id": "a280-BSC01__50000003__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "afa7acec01952eb585854bd6c05e695866849b352c5a9c92ec7c88cae9331cf1",
+      "validacion_sha256": "0e278bde4bdd819ebcd737ef544057da5c6e2d5cf27530127b1ec210373d96c5"
+    },
+    {
+      "id": "a280-BSC01__50000003__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "afa0f537590383bbb3f0e71adb29ab2c458f3b618291f2035e100f0084be94ee",
+      "validacion_sha256": "3b80073659ccdf48c9fabb587f7394c714365b104ce947fb466f0af7bdd8196e"
+    },
+    {
+      "id": "a280-BSC01__50000004__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "1a48eeedb8a6835056bbeef28e2736aa0694a31733e677d3ca3b319002bccaf4",
+      "validacion_sha256": "d983724283a0f029e02d3f09deeb1c0739fc654a05b5540073173dd5ea0ad3bd"
+    },
+    {
+      "id": "a280-BSC01__50000004__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "e265a3f9e58b4b92a8b92cb59ece6397580f59444783b3a9acd226e373b8e8b6",
+      "validacion_sha256": "12151d2982396ef1b6a36103972dd2df630a5929ebf762863b78a8632b03134b"
+    },
+    {
+      "id": "a280-BSC01__50000005__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "6f6f58666f57c6f769810155f89eea641c930a0efaab66eed687818112b19228",
+      "validacion_sha256": "0d0af083cf55bdd35c18d40c89f35e4aa54095461c67ca1e7b2e39d21c18b2d9"
+    },
+    {
+      "id": "a280-BSC01__50000005__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "d2384a4eaa0c22012af99c07a8482c96269b983a8ade557dbfa98cc6f77a8da3",
+      "validacion_sha256": "11c22d386f278127fb50cf99bb2f4978858e97053b21a08344176328419dcfef"
+    },
+    {
+      "id": "a280-BSC01__50000006__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "a96a1207d6b23381467be50b483b1ea74476e3606dd67cc4bd185cdd4dfddc92",
+      "validacion_sha256": "e96671836629ef4387e026378826c964e85bbcce26bd499c2da09b40b32eefe7"
+    },
+    {
+      "id": "a280-BSC01__50000006__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "7a1e941b0f5d8dcf19da097ae9213fe2629d06d5475c909e464939406f184d8f",
+      "validacion_sha256": "fb2c1b626791a7691c2f30d5e2f121041a4d21cf552a7840f61246d4ec7bd459"
+    },
+    {
+      "id": "a280-BSC01__50000007__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "a675a6a9f9f922eec5438f9d7fa5914c22ebfff0a95e0987fb30f64a39c9519f",
+      "validacion_sha256": "fbe3bbe108b6bfc17de5e6920dd185dc3e21ab0535be89e65b8c611b2916031c"
+    },
+    {
+      "id": "a280-BSC01__50000007__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "623dbefb340f00f4d09c8306a7678dc5d3db2589dfb5eaabe3c9e09a5e613093",
+      "validacion_sha256": "963d31dfa4b3c8d04ba8d89fd70e07a61450702a17f3e1a46153898132c742c8"
+    },
+    {
+      "id": "a280-BSC01__50000008__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "d86dee914c171d0460562539cdf05712fdada9bf21789ce785320adfe020198e",
+      "validacion_sha256": "fef39e63577c77b8dae14a926127b28fdd131b75333f4fe0214bb6f479e61145"
+    },
+    {
+      "id": "a280-BSC01__50000008__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "c23d905a6eb3dbd2e29d774c8337f715f7d463e10a6559d44863ee3af2308bff",
+      "validacion_sha256": "ab014026f63f945080b2d70575de5169a43aeff78e8a4dbfe46b63c7b2772fc2"
+    },
+    {
+      "id": "a280-BSC01__50000009__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "3d6423b0e5d670205747bfcccaa02c73bf2bc582aa2f2f682b2ca06f2c7be5e4",
+      "validacion_sha256": "5360da0ad90cb9f0496b57eae356379bc05f89776be9b6323274a87b685f1ecf"
+    },
+    {
+      "id": "a280-BSC01__50000009__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "246462434ee5ba62ff03195849af8da9859eb57b006b1212c92a56b8f5e8693e",
+      "validacion_sha256": "a4c72e3e15019c2fade90ae13d0480b14dbd774bf21b3e60205415513e1a20a8"
+    },
+    {
+      "id": "a280-BSC01__50000010__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "ccfbc01e8c9fdacf62bcd445e8f9ddb1777bcc8e48014acb1185b07fa5571477",
+      "validacion_sha256": "c2e3b4c8300c5cbb757abe6e8b6fe7926bdc051edaaa919cf2a81c8bf866e37f"
+    },
+    {
+      "id": "a280-BSC01__50000010__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "404237147f7657a394d3fba15a3fb96793bf51baa15d175126074f91bfe32d20",
+      "validacion_sha256": "76e3bd965430c0acea71dc39f9de7bcfc8f383bc4fbcf498ca41b86f5a83c5f2"
+    },
+    {
+      "id": "a280-U01__50000001__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "f233aa5062e7737078bf300772f5d0d5cf3f8c576958f527c6a2406418aafbfb",
+      "validacion_sha256": "25440bc32d4c4d7702b0a6860a0f265964bae5c28c7eb62edc689ba19c5da096"
+    },
+    {
+      "id": "a280-U01__50000001__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "1968f8e302a782f80ef951ebc43c40da225990418b49ab8d145f5daa811f3f41",
+      "validacion_sha256": "f2e0346fb437ae6c0583afadde916900e1d74fde2d99025d6196b191d791572b"
+    },
+    {
+      "id": "a280-U01__50000002__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "d12748824aa104549730981db9adc69379ca9559afcccf8b2c19ceb15445c195",
+      "validacion_sha256": "952ed0c7a0906a7645065d437b856fa42fb717de242ec36dafc59dcf568d6ddc"
+    },
+    {
+      "id": "a280-U01__50000002__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "64edbd5b0ba2688b7351051510371c1f6ffaa2d4b64c618432536b050bd6b94e",
+      "validacion_sha256": "83700665fc519662f34e9287c549989a4def07bceaa8f43a67e921e5dda7d5b3"
+    },
+    {
+      "id": "a280-U01__50000003__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "148ee874db0ee9f822c55fe216ab21724b379056e13f60ce4f738b58c144a2ab",
+      "validacion_sha256": "2cd7f63fcbd874f6100fda8b3328560c6c8de289e09a186dcdbca9fa4286ee93"
+    },
+    {
+      "id": "a280-U01__50000003__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "54ad2276cfe9d3e721b9ed540220c0505adc1278598f8bf6518d834849bf373c",
+      "validacion_sha256": "f06fcf5a4cc4573e1061b6b2a572a368250ea648d5ab2ede7dc2718c832063bc"
+    },
+    {
+      "id": "a280-U01__50000004__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "ff58fc5c167384485885a6bef18b5584a021f05acb1c4ff474b5ef96ac3373cf",
+      "validacion_sha256": "aeffffa09de24f2f27931da74bd16b15ccdb7a71fb776b352d299614fa7fa8ed"
+    },
+    {
+      "id": "a280-U01__50000004__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "fab487ae5bf74d67616e56e5015ee5ba22791286ff6073c4c0cf603651108da9",
+      "validacion_sha256": "1ae5b916425f5242fad18ee344be85767a0a3a8f12d5c422a3690fb847c48e4d"
+    },
+    {
+      "id": "a280-U01__50000005__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "26f3b75d7439480d056b76b73c3686ee3172d9ef00a52278f7fc85cfa3b003a9",
+      "validacion_sha256": "afe994aeb7eb3b95d6174798c1a1d8f307a61936df8469f1a15bad240bff312a"
+    },
+    {
+      "id": "a280-U01__50000005__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "977729627a5611525d69d78d6c15734967992aa47a3c6169c313986ccb3927a6",
+      "validacion_sha256": "01a6a946e9ed5042833485135d1698efc0b33cf703246389fe6e8e0c3a6b4712"
+    },
+    {
+      "id": "a280-U01__50000006__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "4d0f24186cecdc69d49aa1b7c41c513864520c72677b6fc622cdd9fcaf409e4c",
+      "validacion_sha256": "b7101e96e7d159d6bb6ef4efaf06c1441343c169b146ddb76e685a5dc3f26c01"
+    },
+    {
+      "id": "a280-U01__50000006__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "10d22a62a80312ba1ee2922d490e11a2ffba1780e31b0fdefc266808e0472ccd",
+      "validacion_sha256": "97f96e8cf65c9cf7dfb201225b7a42fe388b3fba239d73ccfddf180914f1d9b7"
+    },
+    {
+      "id": "a280-U01__50000007__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "28fc7d9e6055bdccc68a6d23fc27a5a389c3f331c16824ebc135e1a1cc12964e",
+      "validacion_sha256": "e216bdde0e3aa928047db72e04e1e57387f862f357d9a27bfb418f6945198d93"
+    },
+    {
+      "id": "a280-U01__50000007__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "333c7b7dfc77629121b5bbeba3d1fc877eb9cc63d1e00e95bd6b306e76a0fee6",
+      "validacion_sha256": "9ed00e93a4844f520f202a5cdb36b28c5d547466b904bb572772eff90fb6a686"
+    },
+    {
+      "id": "a280-U01__50000008__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "6e90bba5af2287a19e696d64bafd9f676842c08e7ac0e92a3ee7e184b423fac1",
+      "validacion_sha256": "46409d46c85f3737cee32ba7392dbfdcc6590d9d39b4dd5d16118e03a3779d59"
+    },
+    {
+      "id": "a280-U01__50000008__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "689e05d9749c572ceba119e9a7236c0b4f304d262b04a256deca3e0cd833c0b6",
+      "validacion_sha256": "d3b9903ae2da443c9f94fbfc27aa384c8aa37002f5e7eff7fe6e02e2f42f0a2f"
+    },
+    {
+      "id": "a280-U01__50000009__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "666160ca404761d1d3d0013caed8901e607ff6bd51a0651737a0c437eef5f9d4",
+      "validacion_sha256": "b2648189159973c672c0f95fc82dc866b2640ba453f5aa57956aacd5edab25d9"
+    },
+    {
+      "id": "a280-U01__50000009__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "a509698e74edecbdcd3a15d62ff8160c8886b3ccb1cb5f00acc497c0ed5cf8e2",
+      "validacion_sha256": "edd8cbec7244eae29155d8722331ad53961e967cd61392ce8c68b1f9c6c7fc49"
+    },
+    {
+      "id": "a280-U01__50000010__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "f3c53b5304da95379a09c17c54a8f0a56809c3b97226f7d9a883af80992920e5",
+      "validacion_sha256": "811bc559a5e298f28814efc4671f4e82d4c766678c9ef0a78f818a51164ced65"
+    },
+    {
+      "id": "a280-U01__50000010__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "b50c2e9412ecc4d25b7b9b83d2975fd575c48da8bc865473254c970b4deb4eb9",
+      "validacion_sha256": "a741470878714433f72a7dc88f117a8a247e185faa95892259534e03c91dd423"
+    },
+    {
+      "id": "a280-USW01__50000001__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "51f0dc3b65d62b152a29a5290641161adefa1d6cb29e41741e1e0e58e5e56ccb",
+      "validacion_sha256": "825f3006c37b97003884cac6107ac7e2234020bacc4f756af14b994f3af42d05"
+    },
+    {
+      "id": "a280-USW01__50000001__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "365d8034cebcab16963f5848e47ad990dfc7c4ff22288af2084a7448cf71604b",
+      "validacion_sha256": "17a9f4ad165e0c0e96859e216c42e489e0e53a9569b5179c62898416fbc49dcc"
+    },
+    {
+      "id": "a280-USW01__50000002__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "a09d4c8bb113213eb860cf06d81fc4388673e8fdece924acf340dcfe51566c5e",
+      "validacion_sha256": "a73092c42623ee245560878e5f3818ece6e867ee9f1fa204701d1050ca0d076d"
+    },
+    {
+      "id": "a280-USW01__50000002__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "d64d27c234e60d32fb5b3bc92083f6fa5b79c4d14af405f103974f352c811bb3",
+      "validacion_sha256": "500ea8045b8f62d3ecfb971973277e1ce7738910260ebf9e187f227997af3bc8"
+    },
+    {
+      "id": "a280-USW01__50000003__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "12a22aedd3fe5b65685b3a06c863ba758253ebe853f77f497f20ef3d890d59ee",
+      "validacion_sha256": "c4091d1b67c838c334c4b77dc74ff38e9d7491c7a821f6e0f602bf7c71618cd7"
+    },
+    {
+      "id": "a280-USW01__50000003__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "dd40c8ad9d5c50a22e9a815504e1759635676d5028ed3450d54e9931f99fa0dc",
+      "validacion_sha256": "3493939da92fa81a53d0c4eac2f25684052e41bdac3a94cedb1d8c53e127b738"
+    },
+    {
+      "id": "a280-USW01__50000004__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "6cbb578222590d9c3ea1f03fbfc22cf7177e93f7086cf5ec85073a472cea94c4",
+      "validacion_sha256": "1ad201667803b0dadb74f30b59d2bcc21978576e1d2642515535d9387c0215f3"
+    },
+    {
+      "id": "a280-USW01__50000004__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "3b169cbe51450ac5383222c856299b72f20865ce9331c6d37312b21424f820cd",
+      "validacion_sha256": "00d3b5ddad9185d471ce7f5fbdc846b2ae5a506eb4a189bf8a8fe5d808869089"
+    },
+    {
+      "id": "a280-USW01__50000005__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "c57587d6a79104f0710e0f81c704d00a3eca0ac46b6dd039e0dd98d14237ea8a",
+      "validacion_sha256": "ee442bff2b565edd3b48e6331e95957edec2c3ebb51f4831ab81f98a20542525"
+    },
+    {
+      "id": "a280-USW01__50000005__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "7b66ac3e59f446801975c9317e7b775f6d822749ec1b53dbf6d23d207c89cff5",
+      "validacion_sha256": "911c626ec7be0cf5d46a37c3beedbc407a4ffd941a0f141640ff16990dd8087f"
+    },
+    {
+      "id": "a280-USW01__50000006__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "0874b34a21001dfcb2cacf6498aadf755f9d4526c7a0519eb82a877712c3a70c",
+      "validacion_sha256": "82a25895e09dd5ee99297b61dacf1af0ed1bf9843155e8565963c9506bd17c58"
+    },
+    {
+      "id": "a280-USW01__50000006__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "0a99fd009afb17abb2ffbd065e05ba4be8bb0a4ff16bb9f061ffb3a9957be428",
+      "validacion_sha256": "5e8960f6760e9f77c7236d8b0539aaab459f798a688dafa88bbabe1b4a959f9c"
+    },
+    {
+      "id": "a280-USW01__50000007__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "83c0917277dbd0b532fdbce653ce4eec5e58f272d5a20f75c9e433e827244281",
+      "validacion_sha256": "ff35e3397fd2191060f3d40c4a9c02368e6869ceb6d1710d6de2b97e502a0c77"
+    },
+    {
+      "id": "a280-USW01__50000007__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "5edb9dbbe61c8b6335a90d3a4c4f7db5ef9a2d497be27872fd06501a8a34ef7f",
+      "validacion_sha256": "dbde40116bf5d4e61e44afa87dd27fdef3528f38c8538240e946bf49d0b2fd99"
+    },
+    {
+      "id": "a280-USW01__50000008__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "722062a9b9abecd99026647837ab4b6237d16f58589bd6a44c41818473fa2b40",
+      "validacion_sha256": "3c8f640f550cd8b0c4f9ab3574ce9a62bb98b1590d73db2157ab954dcb77d954"
+    },
+    {
+      "id": "a280-USW01__50000008__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "d291ac8f3a3120a485d4b11ef54dd22fdd26d1f9927103302d5a264c7bca3e4f",
+      "validacion_sha256": "6843ae23654420750567686c558b163c234b019fbe2be72a44d6ca2db55cc913"
+    },
+    {
+      "id": "a280-USW01__50000009__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "1396c77d9ee88a5205b2f551e5ea64a91eb84223e8941004d6e768cf49093fbe",
+      "validacion_sha256": "197ce609cad2267ddab51b39618ba0b48a437336a1f6455af269f1ea6ac1afb3"
+    },
+    {
+      "id": "a280-USW01__50000009__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "eb2c2056407b7b9d1069ae410d2cfc56591269b5b4329b75e2bbeebda6435512",
+      "validacion_sha256": "e8fafcf493901f416411d28b193d09230e37d04ee08bdd8c8c28bc451de6bb64"
+    },
+    {
+      "id": "a280-USW01__50000010__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "b930574810d9eea47400724c145ea2b04534e2fe7be4d2efb1ffd2e7223ad66e",
+      "validacion_sha256": "d8bade76a3eb2224c65ccda20bdcddd414df40c9beb0c21763aeb014522103c1"
+    },
+    {
+      "id": "a280-USW01__50000010__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "f2f293af4ee0562cc104d8a3282d7fc6a1ea6b4aa9984da86bbe0cfc502b7e1c",
+      "validacion_sha256": "0a4b62e2d86385f3cdf79f57b79a44930d290c258b9aae87d251e3e2c710cacb"
+    },
+    {
+      "id": "fnl4461-BSC01__50000001__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "ce859377bbe354cb00eb90b863f65d5d8dbbeced01fbf20086748c64e2b08c36",
+      "validacion_sha256": "762cbb79199c0864433f244ee16403d386a3e88dda76c0930ffe25c84f972c4b"
+    },
+    {
+      "id": "fnl4461-BSC01__50000001__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "4ebfa93fd855875ba6cf7c4b652f165b1a4dc739bcea3cb8f6b9d2d8b6af8494",
+      "validacion_sha256": "7eab52adb026dd4b014472734a640ef53765c8982d9c5aafb0730c3cb074ecdd"
+    },
+    {
+      "id": "fnl4461-BSC01__50000002__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "b24d63c187c4ae1cd839d30d6905382b7620c40f1d1e5f421441e27b3c2690a6",
+      "validacion_sha256": "736dcdb8867db95efb1b7b98b6ee4ec76b2e57660d62390012e06a00ae6d381a"
+    },
+    {
+      "id": "fnl4461-BSC01__50000002__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "39bbbea6c5abe380175d3d891ff75324f64694d7dcae4ec579a1189e403e5ea1",
+      "validacion_sha256": "5c26e49d2804551604cd61fc05c379fe342aaf228817924fb118711dc70c1d74"
+    },
+    {
+      "id": "fnl4461-BSC01__50000003__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "aec3951987f7ad927595d1fdf44e4f65d96befccc4c7d225ba0cc9f6129a9f74",
+      "validacion_sha256": "6260efa455e6d8f20115dd924cd255134bc8c2b4349bc836c49482ac2253f0d7"
+    },
+    {
+      "id": "fnl4461-BSC01__50000003__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "a0664146b09431ba73df3036de75a1802aa7a9f745695763ec67b27dcc899127",
+      "validacion_sha256": "af53a39d545ce650afd570b6eb32bbfc9cbbff91161d5a4ff804f076cf26ebc2"
+    },
+    {
+      "id": "fnl4461-BSC01__50000004__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "02f75e52d8a73795340b78cf576ec4efa34f3cc218c1fe7bd606c5e6c2cab4d3",
+      "validacion_sha256": "84eee5a249621c5fa3fb37b0d508ec3ae758e3e50857105937be302e826b6e58"
+    },
+    {
+      "id": "fnl4461-BSC01__50000004__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "f498ba50dd954412a09cbb1e83599f12823ae779f167a17236a83f0840d308d9",
+      "validacion_sha256": "8ea1efe7fa40edfa84c747e8fb2aabdc56a7de561c9afde684be61dbe7880778"
+    },
+    {
+      "id": "fnl4461-BSC01__50000005__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "4615254899c2149a987a4f6b6f8bfd0f8353c58152872cb0b198eeb82203bc72",
+      "validacion_sha256": "2e02b9fbb28e794b6a18385bbe725480aafa80324ce1a7fc4154d6790ae9f88e"
+    },
+    {
+      "id": "fnl4461-BSC01__50000005__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "062edf488f3e076fa07ec6048d2fe587089bb676e282c86d5e68c87cac5b6574",
+      "validacion_sha256": "a1f5d2ef860719f48c8408ff24c02ab1d7792619dd05532b29f004f989c0d2c3"
+    },
+    {
+      "id": "fnl4461-BSC01__50000006__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "411cce485138321252f18eca146f80297f978b19aaebeccd459e4b35672a3c10",
+      "validacion_sha256": "4621dd6dee5dd8fbf03f06e7c0bb28462ac9513bbd05bb9025f618bf4ab3bcba"
+    },
+    {
+      "id": "fnl4461-BSC01__50000006__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "e18215272d21d8c11bd350dcc6378202c2d4e1d99553199bde13151be90ece44",
+      "validacion_sha256": "92d8e23d9229fbfacb23d6b3f22cc7cf262b438e8fc7eafac42f45edda6ce00c"
+    },
+    {
+      "id": "fnl4461-BSC01__50000007__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "4a8ece29624d9d22d9fc3d47c4054d9a9d06fa448d59c4b299f429990bb6f2ee",
+      "validacion_sha256": "1e31ea4c79f35581e4f32af6c7bb9ca1a3c5ea7ea9d1da638c0921d334943434"
+    },
+    {
+      "id": "fnl4461-BSC01__50000007__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "aeb38299bdce83d551dd319afe70e082b484b4ce6cc457c4cce55479cd69afe8",
+      "validacion_sha256": "ea9107cb3d7490ebd30436c60658bb1de4ba785d81856e335e20a38c4414c87a"
+    },
+    {
+      "id": "fnl4461-BSC01__50000008__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "5d4f7bb612ec3ff659291a837010b1118edbcda99b77371838a76096c6f0569f",
+      "validacion_sha256": "a82d97e784b042fc7e7fc76b9024bc9d90ed9f0e816ae3b24d28940bae8ffaa3"
+    },
+    {
+      "id": "fnl4461-BSC01__50000008__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "83a165d7af0af40babfdf9eacbb195b4254943131e2f24be1f63f0ce79d251b6",
+      "validacion_sha256": "c99c349683f01541c893e4fb82f1d3982504b3c92edf4cc09a4e67774d87ecd6"
+    },
+    {
+      "id": "fnl4461-BSC01__50000009__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "da544d565ba82018ac93d669005fc4a460686ff06dd40c9c7854acbc65aa8224",
+      "validacion_sha256": "1c703912f271c35dcb08c278c044eb423784dd123406e5dcdb667ed4ad7d3383"
+    },
+    {
+      "id": "fnl4461-BSC01__50000009__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "91fe31bfc43c2c65bf0362c4169aa12ad8fe4d8cb6dab4a42fa84638385854d1",
+      "validacion_sha256": "92bdae8e02beb8a0f5b5404580606a76bd3f061c200983f9e11a66e726186dc5"
+    },
+    {
+      "id": "fnl4461-BSC01__50000010__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "995f29d1d35adfebe7efcc0c1b4e8da32a6a47cf3cff7634ac6a090973cb86b8",
+      "validacion_sha256": "e69e3eb3626c3dd6721f11802ba3aad3fde07a12cc5a53a1fbb7a5684cbd8441"
+    },
+    {
+      "id": "fnl4461-BSC01__50000010__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "8b590dd050a81e96cb7f31d55bd9614e7f54654ca758a26565cfa9fd2b545f5d",
+      "validacion_sha256": "bd61095f10ad3b29dd7b8f0c545b048514910a950afe9febad08bdb7e98396bd"
+    },
+    {
+      "id": "fnl4461-U01__50000001__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "e80656a7d1455fe5118c77ec60063fff84d3c728d6950ab523199a7566a9273e",
+      "validacion_sha256": "d90e4e2620568ae5952ed7e59879645c1b4937f9d18ef99686150bff44c79e58"
+    },
+    {
+      "id": "fnl4461-U01__50000001__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "281c38548f88624b9de3c6ea6a39b5a4c866d8b104033268e80f588ac3a6c7b5",
+      "validacion_sha256": "2c36e578a23558fe259436c79984b5c5422d7e6ff7ae8a2db6c68ec1f9f52a87"
+    },
+    {
+      "id": "fnl4461-U01__50000002__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "37e49dcdab3af82d5ea8eff52c8c251c9fe9d278d2c05e3deedfda3721ca40e2",
+      "validacion_sha256": "44ef98fe14d4e1d9b603dac814100f4ce0ad2e7a91e21e6c622a7f50573b60a7"
+    },
+    {
+      "id": "fnl4461-U01__50000002__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "fdc86633ed6c6669bb0682021920f239b2599974421f23304bb13eeaa0f064b7",
+      "validacion_sha256": "eabe8deaf6480bf0cd5c57ac729ee2f83c653cb95b464f53421c5f8a6a7ecf84"
+    },
+    {
+      "id": "fnl4461-U01__50000003__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "6102df41a630ae1a2a6e24eee27222d268ba2c77d1796851f519abe76b45546e",
+      "validacion_sha256": "823e31a7427bdcb7033835a435d14649f9797e7b6cdb941fbaf51c366cc063d6"
+    },
+    {
+      "id": "fnl4461-U01__50000003__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "0608465c3ad98052e77acca3438ffa61cb9b0f23c1b7903ca251c86c39d06842",
+      "validacion_sha256": "85f466685dd7114f8ead5cfd1ace5a2212e2fdcf72b9bb24621a1a1b28c03cdb"
+    },
+    {
+      "id": "fnl4461-U01__50000004__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "38460514ed6673b89c4a5b679507aafa5e6f9fc9260519597c09b214766b3041",
+      "validacion_sha256": "365e5a35a7983a7fe0aacee1570b202cfa09a99ba46770cd628da86b0049e84f"
+    },
+    {
+      "id": "fnl4461-U01__50000004__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "8408d632f4851baed3708eedd24732a36ed4b0a1315258f12bc0eda6ae741c78",
+      "validacion_sha256": "a0b3a6ed06b3d668670d356db70bb33b0455ffb5e4ce4f2d1a2e9924b0e41492"
+    },
+    {
+      "id": "fnl4461-U01__50000005__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "b6ee8aea96fc148afa343b505f5de6fb94cd94abd279720d37c4bf9d44cae13e",
+      "validacion_sha256": "4263db670633aa1671f7cf246a59f8ce3a9610c73e5405c82403919acd835af8"
+    },
+    {
+      "id": "fnl4461-U01__50000005__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "be43bb83237d916921a38a0177378fe1927228431becbaa638c86ece7c912aff",
+      "validacion_sha256": "ed95c020b3b57b450a877a88906e8fa656fcb58f3044b3a2f354eeec758b925d"
+    },
+    {
+      "id": "fnl4461-U01__50000006__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "0fb96eb50d6aede9ab47eadb1130e69513f6557d6e574e4e6ace085da107f255",
+      "validacion_sha256": "2189d947224944e91d75489e935dffa37c37c6acdec0b9aa8b99cdef6e04762e"
+    },
+    {
+      "id": "fnl4461-U01__50000006__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "12e7795c2082ab57a2b6619f21fa19fabff36f3a0527b8dda0ffa50a3b625bd8",
+      "validacion_sha256": "d3e46ca2e6e31de13b6c4d28876a7ba5afa15fe3f9051251a8ec09e6ffafa588"
+    },
+    {
+      "id": "fnl4461-U01__50000007__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "cd06f4d4819f826a8c80198980eca65afef5c70c82a5453ac0e33fc1e569dea9",
+      "validacion_sha256": "e205e410de92920294927947bd50873a56e5a976f5a757962af4c22e0e6fbc01"
+    },
+    {
+      "id": "fnl4461-U01__50000007__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "08a8834aa67b37dcd0fbabf1bd37f078c43d9b4b75a4e1abf5073d3cdee41bc8",
+      "validacion_sha256": "c023bac8a175a548b67476e9ab1afdc8415cec334376c47b164057dc16554986"
+    },
+    {
+      "id": "fnl4461-U01__50000008__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "8fbf6c02ad2570302e48166e098e37be1a735f05b70ca39cd101b7b52f13ba05",
+      "validacion_sha256": "b8a6c7bdb3abda9ee92a00da1ba01fdda5135982e21e9567001e38fe15703104"
+    },
+    {
+      "id": "fnl4461-U01__50000008__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "33c6fb5622893bbb30a0337000a796e1b31f61f0ccaf1d202ee1ba66cd2eaedf",
+      "validacion_sha256": "a815df5c52accb7f8aece55b3a4d7ec4e3f8636bda00bd6342be6141fdcea6fc"
+    },
+    {
+      "id": "fnl4461-U01__50000009__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "5996c9bbcc2e228d5868a472293d9e77c5cd9d8df8ba572de373e3b0e8b0bda7",
+      "validacion_sha256": "5dcd22d144eda2f3cb269009e8fa91cc30b1af4bc14bcd4973f1a79c9399f717"
+    },
+    {
+      "id": "fnl4461-U01__50000009__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "ac35fbd94b21654a23780febb36248bc078ef994bc94d5aae438d461e208801e",
+      "validacion_sha256": "5233d6acf663d75d61d2328d0fba73d83a999e1fbf27db4cdcbfd3600774f99c"
+    },
+    {
+      "id": "fnl4461-U01__50000010__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "e70bafbabfc7668dc85600b1a43e09579fdd86774e94eeb8e3e87bd1a8012c32",
+      "validacion_sha256": "aeb4b23a3b0a90e53262883402f8c5a51b11f4a1b61064f5d4e716a67c96f69c"
+    },
+    {
+      "id": "fnl4461-U01__50000010__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "592261e56bac5ee5af4b7f15569f915892fb5d0b9e7efe48484f61d29f6f7285",
+      "validacion_sha256": "132634d1b578416890fc890f8966a8b9ff6696f1aeca27c5ee2bbdd263202f5c"
+    },
+    {
+      "id": "fnl4461-USW01__50000001__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "7a76e360e30f1900ee90ef2c39280a4b5b34efef13f792ddee10e7cfc705927a",
+      "validacion_sha256": "88e2fde68394542381e99edbdccc02b0c86ec10f4a08ec07831b15ed65390ebc"
+    },
+    {
+      "id": "fnl4461-USW01__50000001__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "e29adc3e99d415890200e81fb76e3c704c1e045f92a1e50c8168fe1cf9f4b39f",
+      "validacion_sha256": "f47d6b1931ece7e659c4cc3b6f8d3ed73eb4f0c8a395345c4fdcf15a270af813"
+    },
+    {
+      "id": "fnl4461-USW01__50000002__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "e10992346c6a30a4b12e4d9656bbf474817c2a5d31c79eff34705bd13f266a77",
+      "validacion_sha256": "cb2b4f0c4f9059e91c6f5d3e6d37a4d76bed852f0fcb3822e65e656d1112a294"
+    },
+    {
+      "id": "fnl4461-USW01__50000002__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "cd8f4f1e5aec4e5846b0fb0ec471434f6452e46aa8faf64aac42240a483af967",
+      "validacion_sha256": "8ed1fa7fba409046cfe9f48a2b8d2c6322e38303b2cc0360a0bbdd4ada5df217"
+    },
+    {
+      "id": "fnl4461-USW01__50000003__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "e9e93868ece44ba896db642841ba6a7341fcf6f56d7f710c2608548353c0b719",
+      "validacion_sha256": "e98b34469de8bb660ef515fce9b14e3ad8cb7b883320c600ec7b0753203a98d0"
+    },
+    {
+      "id": "fnl4461-USW01__50000003__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "3ba406ca61357ea571b241ca2fbb2350a2cfd6c45a14dfe91b7e1a6a54f38480",
+      "validacion_sha256": "386f429e7382fe71323a181dc3f4ffdc977442ea52e3537393e86e7fee1226ed"
+    },
+    {
+      "id": "fnl4461-USW01__50000004__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "64bb53b0f0e1ebc3a5644c5c9693bd109a2ddf591706b6d5a563d4335923ff62",
+      "validacion_sha256": "5820f861782cd0884aa81ce3e808b2e6bf419fa7a74f9f42c43328ee58a7d6b2"
+    },
+    {
+      "id": "fnl4461-USW01__50000004__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "15cf9d9c495a48805bc8580a5fa2dabfb2709900b457df699f65ac4851ba3cc4",
+      "validacion_sha256": "f85dee0d005e49930a29ff91cf6bb7f742cbb15d52c16f9899b3359663047867"
+    },
+    {
+      "id": "fnl4461-USW01__50000005__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "0bd195ff46751dc011680b2aa238ee7a78931819ff25d89336acf2a00893a17d",
+      "validacion_sha256": "dfa1cdc01d81d0225cdf2528cca4122722737951e5f702c96a6f37df4670549e"
+    },
+    {
+      "id": "fnl4461-USW01__50000005__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "2454d658ab8f861fa862e7793495f2e920b54042e000accc7446203ebadf312d",
+      "validacion_sha256": "99c546e22e6d044afc60d9e34fbf51a80364d284d8daf412cbc20b70a2415a79"
+    },
+    {
+      "id": "fnl4461-USW01__50000006__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "4145c4c103d3472d0cfbed4db1476e4d780f0445c70456ea4fc1892879320c1d",
+      "validacion_sha256": "72532e3e76c2643956caa56b1c556e3142390eb24d48897e144a218ae49a5530"
+    },
+    {
+      "id": "fnl4461-USW01__50000006__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "2622fd1e9519b29b82aec0cb8d4b771d4e7bd96821018e23920eeffd63f66d95",
+      "validacion_sha256": "b9c0b2616e2abb674d6933af2eae113238fcb367006a63c2e8939ec540c61415"
+    },
+    {
+      "id": "fnl4461-USW01__50000007__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "0f67754f2435aa242be8fb60d8cbb4ecf59db36bbddd281c93a4ef958a2f275b",
+      "validacion_sha256": "5c808df0d5d6240b8cb730232d8d97aa5df3459d65d6cd84541b4aa51cae5d9f"
+    },
+    {
+      "id": "fnl4461-USW01__50000007__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "3320417febded9e8ea29530d99bb9cb2b8daf1d63baf6d52eb9735f163857581",
+      "validacion_sha256": "feccb5082a32200a74af39c8d4af4c9cf3331ae288843c380fe45c12bda18f2f"
+    },
+    {
+      "id": "fnl4461-USW01__50000008__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "a998caff14c5dd2c9f4cb425a288b195d664648ba74dbb06754f221ce1e44388",
+      "validacion_sha256": "3ae94ca7d622a229be8717edf6e3d9211ba917483b097574b7508a6c6f56adf6"
+    },
+    {
+      "id": "fnl4461-USW01__50000008__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "7c23f42b49a37dad4e87aa86b4a7156f2db348a02476886466627cc57932cdc3",
+      "validacion_sha256": "47fda416d09c131bd4fd5ab83cd5c928223687cdf4cab65c62f8a1e919b18358"
+    },
+    {
+      "id": "fnl4461-USW01__50000009__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "700a6bdf0dd960c9c0fe5a3c5f98dba366d94f165fba79249e237033b64701bb",
+      "validacion_sha256": "6875913621fc992517eaac2eb7a186ed3b9ea7a94fc79879e3466f0a424b8c14"
+    },
+    {
+      "id": "fnl4461-USW01__50000009__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "465546ce34675f10378381881d01990622efd3168fc331639e4d8c08ed13996c",
+      "validacion_sha256": "46124e662fa07f6c18f7f8a67fcae2c1850ab5b802155f50b6ccb3efe1eb7c04"
+    },
+    {
+      "id": "fnl4461-USW01__50000010__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "6ebefc75d72995ebb8c9124a3bbb7f571dc5d17519821eabca896050827b73d1",
+      "validacion_sha256": "56dc45f6496dbaae47f777517081139241503dd1e7336b57f6111a5471528187"
+    },
+    {
+      "id": "fnl4461-USW01__50000010__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "0745e2b82b971843e23197c22ccb5134315654e4d4180e8e9fe837576090f0f0",
+      "validacion_sha256": "487b069c5e407104cfa58afd56fc9d46c1baf77d584a39749a4c80041a03dd28"
+    },
+    {
+      "id": "pla33810-BSC01__50000001__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "7795f046d8bee4ae6587e575bc702645f74ebce2990955954bc3ff0d05c2a7a5",
+      "validacion_sha256": "91f540a70f0598af7dcb378af7dcd5c922d11c30c8ff7223c83955e2dc608f80"
+    },
+    {
+      "id": "pla33810-BSC01__50000001__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "7384144c2d8f8b9a587653afac0e827085f51e050829232dedfc5b357581456a",
+      "validacion_sha256": "8ec26c6ab4e6cc6969f2dffeee39e426ca111d296be597ff06343e2eba2482ed"
+    },
+    {
+      "id": "pla33810-BSC01__50000002__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "3fba828df40f89e6bea9b8d95cf1df8dbb75dd6c43cf209c56a3008ab9d2ab5b",
+      "validacion_sha256": "581c9252c15b2167b1e8e65485f4563b9755a7a40950a2e54ffed9a63de2ee2d"
+    },
+    {
+      "id": "pla33810-BSC01__50000002__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "9e2f5acf5ddcc8f859d01bfb8b5f7825b4f25cbd6f8ebb42726dda96c22430fe",
+      "validacion_sha256": "e6129d8cecd941452869add0039fe969d6b1dc133e354f39875d6f4d94737227"
+    },
+    {
+      "id": "pla33810-BSC01__50000003__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "62dfb35eb7d43b755718fc5cd1b128fff478926f4020fa0dc8f2794f9382a7ba",
+      "validacion_sha256": "c8440ca0951ea14fa52f122ba930d0320b195e0de0baa73565ac13c0aa0094c6"
+    },
+    {
+      "id": "pla33810-BSC01__50000003__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "0878ef4f8a3814a986d0e987d784ea2e64cbe48955879cb5fd4649e85ffffc8d",
+      "validacion_sha256": "acefa870f884a3414978c0d54886930aa256c109108321ad0bb945ba0f1b4001"
+    },
+    {
+      "id": "pla33810-BSC01__50000004__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "ada3d3a4e8865d9033eaa7c10cf3fe45ca97a5a0718dbd8645c087d5eeeb6e79",
+      "validacion_sha256": "8d1157e9c53ed1a2d4df1aafef233dee6e2a92cfcf8756a7302a67541712d8ec"
+    },
+    {
+      "id": "pla33810-BSC01__50000004__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "9672c459ad0cd662c947678cda9de9000e2a7ae10144ad290fabfe8a1f3cefbb",
+      "validacion_sha256": "816468c259e1bfab0dc9c6a461d60d2af634886d099ea5c31fa6a28e07b7696e"
+    },
+    {
+      "id": "pla33810-BSC01__50000005__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "473a4c1e3c275f093c0cc39bedd47d6232120a5c05a66aee1d7f0a03e973d328",
+      "validacion_sha256": "33aecc8accd7ff089c0ce653739c193f32485c84c53f460f592c6f6487a3b607"
+    },
+    {
+      "id": "pla33810-BSC01__50000005__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "afe17a4d817f7cd7eb0250cdfa07f21aad56697f2a9795170a3502c7fd6bfdec",
+      "validacion_sha256": "195e7d8264622e38e94b40105f9eeba04602da600aa82b6a47f6d0d00aeb9430"
+    },
+    {
+      "id": "pla33810-BSC01__50000006__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "c8f73c6c23657ae008f2628f8bb780eade53a28ff67f9485b0435d74f6ced866",
+      "validacion_sha256": "6bda5d04f9646844d43f4d02feae675c10cdcdadc3e9a7eb26dffe5ca5981b51"
+    },
+    {
+      "id": "pla33810-BSC01__50000006__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "d869fd6dd43a75733f0c25e746218d03378aab6949f07d27f3a119b3438a911f",
+      "validacion_sha256": "75add6c7f786d4ab67d63e0d612c12d0b032541c06213334204a77ab2c9e72ff"
+    },
+    {
+      "id": "pla33810-BSC01__50000007__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "c17fdf13cb318116e0d413ffbabb6e05b47ef2997ac8057136aaf1fb8a15a27f",
+      "validacion_sha256": "827c88eb290834943aee57efaaea86cfdff850163ca0e434fb960d4503705aec"
+    },
+    {
+      "id": "pla33810-BSC01__50000007__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "17a081e31564281c76e54cd5a012832725f483c50e167d359b122419a293bed2",
+      "validacion_sha256": "fcad9457db9d311073f94c5cc90fef179f2936420543dc921ffb6a14c95c03cc"
+    },
+    {
+      "id": "pla33810-BSC01__50000008__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "2557b99790f362d8d1ca6024340707383c23b834c79de7c3483a5528ba70e6d3",
+      "validacion_sha256": "e1f78b0f092af89f7d71dab53395aebb1d4410f76bc757e6e7fdb2263571f1be"
+    },
+    {
+      "id": "pla33810-BSC01__50000008__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "9f01676ae5da325d4382aa53bea09d1dc7c6d32bcf81f27be9b8ce6ab93cdbfb",
+      "validacion_sha256": "824375269388fb0c98128f1ca186ec61b0ed56ed9fd719f0da0f2b746b6881c6"
+    },
+    {
+      "id": "pla33810-BSC01__50000009__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "78b55bb8f834ed552209e937c596e07573f3db4c49a2c8ac0cc94167127a20b4",
+      "validacion_sha256": "831604f1319768699ecfde27e1f9b9426cf99b7a991bc2c269d02d4cb89d7260"
+    },
+    {
+      "id": "pla33810-BSC01__50000009__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "628d6a8b5f5d3a4aaa8f8641a6dc01cf024e181533f3480781b76f6d5f388020",
+      "validacion_sha256": "1d887e3e121466c220bf2517b4de0e9f0bd357aa0341c38203c7d3cadd11b076"
+    },
+    {
+      "id": "pla33810-BSC01__50000010__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "e5dfa27a607c9298f835bc17c5dce5477ad365077cc81eace48f92add4cc59d1",
+      "validacion_sha256": "cbbdaef95620e6b70f7124d9bca88f3e286dadc3cbb200db02e4468b847caed6"
+    },
+    {
+      "id": "pla33810-BSC01__50000010__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "732b8a05eec13a2bf80a5babafff2039c700990b16b564925a5468b42cdbda2f",
+      "validacion_sha256": "8f62512aa3469dbd34946c3cea3f61a7097512486a27a2802fe1914358ea1d0b"
+    },
+    {
+      "id": "pla33810-U01__50000001__inversion_congelado",
+      "reevaluaciones": 4,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "e1757eb8cd2b2d8dafd40327e4bfc8f083f23e010369642a501cd1671c7f828a",
+      "validacion_sha256": "ea8b73cfed188f8fb217032c525c4bb4d7919c0bc3194685af33bbcaa68e8b1d"
+    },
+    {
+      "id": "pla33810-U01__50000001__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "6ca8c377dc725f329c240a0887d8750a7059079ebc56cded0703a83bb2939fc7",
+      "validacion_sha256": "f9342c84fc5b5771f3c2ddd3d4806a939e7f434d2930e3c189b2e642d3b23406"
+    },
+    {
+      "id": "pla33810-U01__50000002__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "e66b7b37f01b220f594c404c7d52b2d12d2022de9cb8e6bff6c41bbe209d4bd5",
+      "validacion_sha256": "97db401d01137fe4995e385c6f55fd9d2c44859f18c250fe8db4cd240fec62a3"
+    },
+    {
+      "id": "pla33810-U01__50000002__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "b09da5e8bbe215ef25f649e4e6c2de01b404e9dc2201864dc60344d85ff7b177",
+      "validacion_sha256": "459094bbcf031e1fe6fb042b7fd62591a1b8c04c5c87e44f1a86ab564dcd0391"
+    },
+    {
+      "id": "pla33810-U01__50000003__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "7bc7df13272c7381719c354605d6661aa320c46c48471003aa37c30f4ab1608c",
+      "validacion_sha256": "092b5c19a25e07dba23392d1d2ac405e31738e24d09225e8a93e382126e1154f"
+    },
+    {
+      "id": "pla33810-U01__50000003__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "5cc2aa5dbf9cdf528e25e0d844d6b1934832efc4f201cb93de3dedaf768ab3df",
+      "validacion_sha256": "a8d10e9f78583c93fc143ee89eada0eb99c9051a8d54b1bee38bc52bf569ff4b"
+    },
+    {
+      "id": "pla33810-U01__50000004__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "253b46813adb46d6968c89f1604c2d1e1983a583cb9afb5871bf869c062d7f84",
+      "validacion_sha256": "39fc8b037dd7356270c5cb125de32c5fe969b576f20f259f4189a240b5ab48d7"
+    },
+    {
+      "id": "pla33810-U01__50000004__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "c14d1fc42d32f0eb0aaee37e7fdc520438d83921f0d786cedcd8d0e6b6b09139",
+      "validacion_sha256": "b64cf2bc347d38436bf022a078781288b16281afa3022b46e44ca29508147732"
+    },
+    {
+      "id": "pla33810-U01__50000005__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "bbb442d10f306de53ad5e82f808434cc722e1ee36f21160b738a1dbe31ca3afa",
+      "validacion_sha256": "ffb5a9b1ed9c2cc0e9830c452b68ddc9ff726e209a604f144efcf2a81d2499ba"
+    },
+    {
+      "id": "pla33810-U01__50000005__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "a58d1f8d2147670056be01234923952ea5cefa688ab15e5d8dfa4bfb6b246ec5",
+      "validacion_sha256": "aa66914c6b5310cf828ce1d98c0cf8a4d8bebc61d4addc1bb4926d46d8583cbb"
+    },
+    {
+      "id": "pla33810-U01__50000006__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "8cfc37a5fda6daab2a1e9b118d2116d20a4d602b27c718e4066aa7b22c9275d5",
+      "validacion_sha256": "6c4516d9f0571970856156855980876980420b12495b070dff72c4d529bc1cc5"
+    },
+    {
+      "id": "pla33810-U01__50000006__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "2ec8b1966931ccabd2c0adef2655eda752e4ef54621430be22035966e26e090c",
+      "validacion_sha256": "bc24075af3d54d9ce456e30277c3f49e41de83636b4f684d69ae642149216139"
+    },
+    {
+      "id": "pla33810-U01__50000007__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "6bde171dc8e03fe74804eb7155e0edc7f273dc32ffa7e9548fa643bede3ca030",
+      "validacion_sha256": "9b809b6fba059f6d06eeb201e6867ebff2e097008c7404154b5076ea2aa3e11a"
+    },
+    {
+      "id": "pla33810-U01__50000007__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "8a6170e61ed34f537efde137b4cc6d0e035191c532de0c35d2ebadbc4f24b670",
+      "validacion_sha256": "85003034b03fdfd1ed0fae2d4f27cf8d0c42b33183935b2eeadda7ac168dbc5f"
+    },
+    {
+      "id": "pla33810-U01__50000008__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "2ef0d2d6fdb3310a836ad29c14697ae1d8db98581278fec9e79c637290e4cba2",
+      "validacion_sha256": "d0164b2fb3c8c1f37f3df5f945885b71d32633ba74ac04a11af65d2e4ca6876b"
+    },
+    {
+      "id": "pla33810-U01__50000008__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "d03b5985050373363655f7dcf59f88f9029476782721d320128ac129dd6478cd",
+      "validacion_sha256": "cbb65269a339a048071e1b99b2cf9a4f4e9aa07dd73334429ea621b54d243fea"
+    },
+    {
+      "id": "pla33810-U01__50000009__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "322a4ef5df6a3226342c52f3feb42981e7cf87e4d44163c028bbe3b9ca421fd9",
+      "validacion_sha256": "c0a6f5b987cac5179f265596e5f86b8273dda9d962d0c8c777af3d078428f264"
+    },
+    {
+      "id": "pla33810-U01__50000009__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "3aae2fb438fc2d01b184523b220f8d401c5f2c2d043c72b05aa1c8030b3c8104",
+      "validacion_sha256": "4cba6ce99b11235ba1108b0449525cf94bd55956fdd1d49e73df2627570d201d"
+    },
+    {
+      "id": "pla33810-U01__50000010__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "49146b61f01ec32b93b81aebcccb7e6cdae308574681ca5c5335b5939eb80c5a",
+      "validacion_sha256": "7e5afbb40707b00b4e753a92a12401b631599e6e4a7980d0e38a754b07b4c981"
+    },
+    {
+      "id": "pla33810-U01__50000010__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "04ad8c37ee8b49d24dbbbca187ff12c3a2cca6584467ab3b540fefd2b0cb52cc",
+      "validacion_sha256": "03be97f7a039ab6ba8d0f63d6bfd444b2c95457ebc5afd0d0f120712a1bcd3b5"
+    },
+    {
+      "id": "pla33810-USW01__50000001__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "4fceeb8d93e3d332a56045d437d68eb7c0abb614163af167195a2d940fbf6797",
+      "validacion_sha256": "1068a262462c8a622e3b53ee9a5851f8bd3e3214696f6243a0b661192f15bfa2"
+    },
+    {
+      "id": "pla33810-USW01__50000001__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "5e31f7c4d0f88d6b9b29710c8f5960774c5a7144d45044f7cb261156e64971a4",
+      "validacion_sha256": "aaf99fc8d6ff95893a0e88eb7eae43b4c657886bb3373b2e8aaa429b5f56546d"
+    },
+    {
+      "id": "pla33810-USW01__50000002__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "9643fb87816d8cfb9cb4b883eb1260c27bb13a07c83e9aba7e8f8889a3d3494a",
+      "validacion_sha256": "8e76877108658295cbd27844e2acf4f0e889df653aaaf1ff591710a99b82f9fb"
+    },
+    {
+      "id": "pla33810-USW01__50000002__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "640c6f1ccbbf3d76fa1d64412cdfb2c207de20c7b978d27ace061f26e3a8bc25",
+      "validacion_sha256": "f911f5fed931e46fff593c432de71e66e9e42e483b9fa916eab749d2c046e88c"
+    },
+    {
+      "id": "pla33810-USW01__50000003__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "b957ee57a083ceb6d819a8ae1d0addbc8d21b00e846d87af39953bdcdd2444ca",
+      "validacion_sha256": "19329b36d8eb3ab4ae00a0f4590fee6d4c941e472717b424a1b8d72feb5c35ac"
+    },
+    {
+      "id": "pla33810-USW01__50000003__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "2da338e0597507a32c7ee8ea1e8e4189124ccaa0333d9d0af9a393645d8a34b0",
+      "validacion_sha256": "c2a0e4d356798c4f2506aeeec7b3c33746308072b65fbeebc462077dbb2cbe9d"
+    },
+    {
+      "id": "pla33810-USW01__50000004__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "c9ac4f8be776e16fb3de0bdd9a882f2db62b36aecbf29ed60db3ae07c04df6b6",
+      "validacion_sha256": "6eaac1b74ee663aa3448c05fd25625fd2e3caa99d3f1b5f0ca1befffd04c00ad"
+    },
+    {
+      "id": "pla33810-USW01__50000004__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "e3b545eb9cdbb009aa846158081d4a2c6d7ce30f34d10fd119d3ce9544a0e14e",
+      "validacion_sha256": "0caf5bf589031c16fe67c66a06361dd221d31eebb8e58805efcbe0233b624237"
+    },
+    {
+      "id": "pla33810-USW01__50000005__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "27d12a249b30d1a5dd34d04b922acdb1666a24972a2fae2a62a90bfe2b2b3f5a",
+      "validacion_sha256": "dded798bc72e9f24df2a8b4936b92775eb8dde83f6efdc3f63f0a4eb24e3873c"
+    },
+    {
+      "id": "pla33810-USW01__50000005__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "5a1f684eb18b89b1fbbbce161e065f33236288081e0e8b83ee6ae255e6ca408c",
+      "validacion_sha256": "032403136e603cd3370d6ed255ba4991e7b04d8c1f2803f5f62f7783c8dfe379"
+    },
+    {
+      "id": "pla33810-USW01__50000006__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "e33974a82d4c1af317533fbcd41900ff3009a0079c329706a2417b3831e8eca0",
+      "validacion_sha256": "61dc3e83a543c95472e7c85bd7e4cf012dad2d601e7d7842d26fbd34f2166ff2"
+    },
+    {
+      "id": "pla33810-USW01__50000006__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "1f6f21a6c7ce2d0f28b34120cb0e250f89d214e28ad7d55b19a04f0d77d86d89",
+      "validacion_sha256": "2b22079c068fc3ba8184e22ad49751faf1958eff24f3a3041a9a3dbdb530d300"
+    },
+    {
+      "id": "pla33810-USW01__50000007__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "d8eb2c31266c9d4982a5b417cf55fa7ef846819f8dbdb6cccb8d0124c2ac86aa",
+      "validacion_sha256": "79bcaf3fa358bd94312abfa5f0e3d812c4793f1e5f7406def4ac508e688ccf49"
+    },
+    {
+      "id": "pla33810-USW01__50000007__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "55f5ec7ee9ac33d0da252f8616ad9877e047ba5563f0364628ba12f1274a1b0d",
+      "validacion_sha256": "119718203e1353ac41028156262787b337349d6a8901aa7c4d399d679297912e"
+    },
+    {
+      "id": "pla33810-USW01__50000008__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "d5eb07a9c9e7acab3de1cd10cdb5535345485c0a56fc08014c2d66f3ffe1114f",
+      "validacion_sha256": "a9b524f51b85fb025d2e48d9b2a945cd987c0061f9c61fa7e7118d3a8139c427"
+    },
+    {
+      "id": "pla33810-USW01__50000008__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "c528d2fa6a8fc9a1296739594461109c0d2d1b1700286f9c6a053d00de041bea",
+      "validacion_sha256": "f4cc4b66627a59d27b6efef6f84630a4e7852dbdd004fe6cad6640f37fede2df"
+    },
+    {
+      "id": "pla33810-USW01__50000009__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "8eefe1675008b5991d8662e3d0eddf801d5ee306e101c51a6a2ca092a1af6fee",
+      "validacion_sha256": "7e74c174a6c4d9518da1a6847a67993816d13fe0e7d80c5ad570cb651b9f7139"
+    },
+    {
+      "id": "pla33810-USW01__50000009__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "2a6059c1bd06f86f9392490e5a995dca872dc07555cbc9bb8590b975f2f57fde",
+      "validacion_sha256": "3c2def38dccbe0f209f943745781a6f795f93604a16e5e892b2c8728d9c3b8d2"
+    },
+    {
+      "id": "pla33810-USW01__50000010__inversion_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "aed705babe00830b3c7c6dbe28363de3eb56332012d68371d3006806640155ea",
+      "validacion_sha256": "d173053a1b279545c3b5ec313a00e39b941a14451382c4dde0e624ac6e0e7122"
+    },
+    {
+      "id": "pla33810-USW01__50000010__residual_congelado",
+      "reevaluaciones": 8,
+      "actualizaciones": 0,
+      "valoraciones_en_cero": true,
+      "solver_sha256": "142de64a12726e5be5ee5b94f56bf027cbccf7527dc9d0e4d16b64de98c49bc7",
+      "validacion_sha256": "030432d91d00c1d51c509f2adf2a14c645063022007aa2eb2038e5992a0f38ea"
+    }
+  ]
+}
